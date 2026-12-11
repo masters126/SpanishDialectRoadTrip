@@ -1,0 +1,380 @@
+{
+  "features": [
+    {
+      "id": "perfecto-hoy",
+      "name_es": "Pretérito perfecto para hechos de hoy",
+      "name_en": "Present perfect for events of today",
+      "regions": ["spain"],
+      "description_es": "En el centro y norte de España se usa normalmente el pretérito perfecto compuesto (*he comido*) para acciones ocurridas dentro del mismo día o en un periodo que se siente como «actual» (esta semana, este año). El pretérito indefinido (*comí*) se reserva más para hechos de días anteriores.",
+      "description_en": "In central and northern Spain, the present perfect (*he comido*) is the usual form for actions that happened earlier today or within a period felt as 'current' (this week, this year). The simple preterite (*comí*) is used more for events of previous days.",
+      "examples": [
+        { "text": "Esta mañana *he desayunado* churros.", "en": "This morning I had churros for breakfast.", "ipa": "[ˈesta maˈɲana e ðesaʝuˈnaðo ˈtʃuros]" },
+        { "text": "Ayer *desayuné* churros.", "en": "Yesterday I had churros for breakfast.", "ipa": "[aˈʝeɾ ðesaʝuˈne ˈtʃuros]" }
+      ],
+      "notes": "En Galicia, Asturias, León y Canarias se prefiere el indefinido también para hechos de hoy, como en gran parte de América.",
+      "reviewed": false
+    },
+    {
+      "id": "vosotros",
+      "name_es": "Vosotros",
+      "name_en": "Vosotros (informal plural 'you')",
+      "regions": ["spain"],
+      "description_es": "En la mayor parte de España se distingue entre *vosotros/vosotras* (plural de confianza, con verbos como *queréis*, *vais*, *tenéis*) y *ustedes* (plural de respeto). Con amigos o familia se usa *vosotros*; *ustedes* suena formal o distante.",
+      "description_en": "In most of Spain, *vosotros/vosotras* (informal plural, with verb forms like *queréis*, *vais*, *tenéis*) contrasts with *ustedes* (formal plural). With friends or family people use *vosotros*; *ustedes* sounds formal or distant.",
+      "examples": [
+        { "text": "¿Qué *queréis* tomar?", "en": "What do you (all) want to drink?", "ipa": "[ˈke keˈɾejs toˈmaɾ]" },
+        { "text": "¡*Sentaos*, chicos! (coloquial: *¡Sentaros!*)", "en": "Sit down, guys!" }
+      ],
+      "notes": "En Andalucía occidental y en Canarias se usa *ustedes* también con amigos, como en América. En el imperativo, junto a la forma normativa *sentaos*, es muy frecuente en el habla la forma con infinitivo *sentaros*.",
+      "reviewed": false
+    },
+    {
+      "id": "distincion",
+      "name_es": "Distinción /s/–/θ/",
+      "name_en": "Distinción: /s/ vs /θ/",
+      "regions": ["spain"],
+      "description_es": "En el centro y norte de España, las letras *z* y *c* (ante *e, i*) se pronuncian con una consonante interdental, /θ/ (como la *th* inglesa de *think*), distinta de /s/. Por eso *casa* y *caza*, o *coser* y *cocer*, no suenan igual.",
+      "description_en": "In central and northern Spain, the letters *z* and *c* (before *e, i*) are pronounced with an interdental consonant, /θ/ (like English *th* in *think*), distinct from /s/. So *casa* 'house' and *caza* 'hunt', or *coser* 'sew' and *cocer* 'boil/cook', sound different.",
+      "examples": [
+        { "text": "casa / caza", "en": "house / hunt", "ipa": "[ˈkasa] / [ˈkaθa]" },
+        { "text": "coser / cocer", "en": "to sew / to cook (in liquid)", "ipa": "[koˈseɾ] / [koˈθeɾ]" }
+      ],
+      "notes": "Lo contrario es el *seseo* (América, Canarias y parte de Andalucía): una sola /s/ para *s, z, c*. En partes de Andalucía también existe el *ceceo*.",
+      "reviewed": false
+    },
+    {
+      "id": "s-apical",
+      "name_es": "/s/ apicoalveolar",
+      "name_en": "Apico-alveolar /s/",
+      "regions": ["spain"],
+      "description_es": "En el centro y norte de España la /s/ suele articularse con la punta (ápice) de la lengua contra los alvéolos: [s̺]. A oídos americanos o anglohablantes suena algo «silbante», a veces cercana a [ʃ].",
+      "description_en": "In central and northern Spain /s/ is usually made with the tip (apex) of the tongue against the alveolar ridge: [s̺]. To Latin American or English-speaking ears it can sound a bit 'whistly', sometimes close to [ʃ].",
+      "examples": [
+        { "text": "Sí, señor.", "en": "Yes, sir.", "ipa": "[ˈs̺i s̺eˈɲoɾ]" }
+      ],
+      "notes": "En América, Canarias y buena parte de Andalucía predomina una /s/ predorsal o laminal [s].",
+      "reviewed": false
+    },
+    {
+      "id": "jota-velar",
+      "name_es": "Jota velar o uvular",
+      "name_en": "Velar or uvular jota",
+      "regions": ["spain"],
+      "description_es": "En el centro y norte de España, la *j* (y la *g* ante *e, i*) se pronuncia con una fricción fuerte en la parte de atrás de la boca: velar [x] o incluso uvular [χ].",
+      "description_en": "In central and northern Spain, *j* (and *g* before *e, i*) is pronounced with strong friction at the back of the mouth: velar [x] or even uvular [χ].",
+      "examples": [
+        { "text": "jamón", "en": "ham", "ipa": "[xaˈmon] ~ [χaˈmon]" },
+        { "text": "Juan coge el tren.", "en": "Juan takes the train.", "ipa": "[ˈxwaŋ ˈkoxe el ˈtɾen]" }
+      ],
+      "notes": "Compárala con la jota aspirada [h] del Caribe, Canarias y Andalucía.",
+      "reviewed": false
+    },
+    {
+      "id": "leismo",
+      "name_es": "Leísmo de persona",
+      "name_en": "Leísmo (le for masculine human objects)",
+      "regions": ["spain"],
+      "description_es": "En el centro y norte de España es frecuente usar *le* (en lugar de *lo*) como complemento directo cuando se refiere a una persona de género masculino: *A Pablo le vi ayer*. La RAE considera aceptable este leísmo de persona masculino singular.",
+      "description_en": "In central and northern Spain it is common to use *le* (instead of *lo*) as the direct object pronoun for a male person: *A Pablo le vi ayer* 'I saw Pablo yesterday'. The RAE accepts this masculine singular personal leísmo.",
+      "examples": [
+        { "text": "¿A Pablo? Sí, *le* he visto esta mañana.", "en": "Pablo? Yes, I saw him this morning." },
+        { "text": "(sin leísmo) Sí, *lo* he visto esta mañana.", "en": "(without leísmo) Yes, I saw him this morning." }
+      ],
+      "notes": "En el centro peninsular también existen el *laísmo* (*la dije*) y el *loísmo*, con menos aceptación normativa. En América predomina el uso etimológico (*lo/la* para el complemento directo).",
+      "reviewed": false
+    },
+    {
+      "id": "d-intervocalica",
+      "name_es": "Debilitamiento de /d/ intervocálica",
+      "name_en": "Weakening of intervocalic /d/",
+      "regions": ["spain", "caribbean"],
+      "description_es": "En el habla informal, la /d/ entre vocales (sobre todo en la terminación *-ado*) se debilita mucho o desaparece: *cansado* → *cansao*. Es muy frecuente en España y en muchas variedades americanas, y especialmente intensa en Andalucía y el Caribe.",
+      "description_en": "In informal speech, /d/ between vowels (especially in the *-ado* ending) weakens a lot or disappears: *cansado* → *cansao*. It is very common in Spain and many Latin American varieties, and especially strong in Andalusia and the Caribbean.",
+      "examples": [
+        { "text": "Estoy *cansado*.", "hint": "estoy cansao", "en": "I'm tired.", "ipa": "[esˈtoj kanˈsao]" },
+        { "text": "He *terminado*.", "hint": "he terminao", "en": "I've finished.", "ipa": "[e teɾmiˈnao]" }
+      ],
+      "notes": "",
+      "reviewed": false
+    },
+    {
+      "id": "vocab-espana",
+      "name_es": "Léxico peninsular",
+      "name_en": "Vocabulary from Spain",
+      "regions": ["spain"],
+      "description_es": "Algunas palabras frecuentes en España que cambian (o cambian de sentido) en América.",
+      "description_en": "Some common words in Spain that are different (or mean something else) in Latin America.",
+      "examples": [
+        { "text": "*coger* el metro", "en": "to take the metro (in Mexico: *tomar*; *coger* is vulgar there)" },
+        { "text": "el *móvil*, el *ordenador*", "en": "cell phone (Mex. *celular*), computer (Mex. *computadora*)" },
+        { "text": "un *zumo*", "en": "a (fruit) juice (Mex./Carib. *jugo*)" },
+        { "text": "¡*Vale*!", "en": "OK!" },
+        { "text": "¡Qué *guay*!", "en": "How cool!" },
+        { "text": "*conducir*", "en": "to drive (Mex. *manejar*)" }
+      ],
+      "notes": "",
+      "reviewed": false
+    },
+    {
+      "id": "yeismo",
+      "name_es": "Yeísmo",
+      "name_en": "Yeísmo (merger of ll and y)",
+      "regions": ["spain", "mexico", "caribbean"],
+      "description_es": "La gran mayoría de los hispanohablantes pronuncia igual *ll* e *y*: *pollo* y *poyo* suenan [ˈpoʝo]. Es la pronunciación mayoritaria en España, México y el Caribe.",
+      "description_en": "The great majority of Spanish speakers pronounce *ll* and *y* the same: *pollo* 'chicken' and *poyo* 'stone bench' both sound [ˈpoʝo]. It is the majority pronunciation in Spain, Mexico and the Caribbean.",
+      "examples": [
+        { "text": "pollo / poyo", "en": "chicken / stone bench", "ipa": "[ˈpoʝo]" },
+        { "text": "allí", "en": "there", "ipa": "[aˈʝi]" }
+      ],
+      "notes": "La distinción /ʎ/–/ʝ/ (*lleísmo*) se conserva en partes de los Andes, en Paraguay y en algunas zonas rurales de España. En el Río de la Plata se oye *sheísmo*: *calle* [ˈkaʃe].",
+      "reviewed": false
+    },
+    {
+      "id": "mande",
+      "name_es": "¿Mande?",
+      "name_en": "¿Mande? (polite 'pardon?/yes?')",
+      "regions": ["mexico"],
+      "description_es": "En México, *¿Mande?* es la respuesta cortés cuando alguien te llama o cuando no oíste bien lo que te dijeron. *¿Qué?* a secas puede sonar brusco.",
+      "description_en": "In Mexico, *¿Mande?* is the polite reply when someone calls you or when you didn't hear what they said. A bare *¿Qué?* can sound abrupt.",
+      "examples": [
+        { "text": "—¡Disculpe! —¿*Mande*?", "en": "—Excuse me! —Yes? / Pardon?" }
+      ],
+      "notes": "",
+      "reviewed": false
+    },
+    {
+      "id": "ustedes",
+      "name_es": "Ustedes para todo plural",
+      "name_en": "Ustedes as the only plural 'you'",
+      "regions": ["mexico", "caribbean"],
+      "description_es": "En México (y en toda América) *ustedes* es el único pronombre de segunda persona del plural: se usa igual con amigos que con desconocidos, con verbos en tercera persona plural (*quieren*, *van*).",
+      "description_en": "In Mexico (and all of Latin America) *ustedes* is the only second-person plural pronoun: it is used with friends and strangers alike, with third-person plural verbs (*quieren*, *van*).",
+      "examples": [
+        { "text": "Chavos, ¿qué *quieren* ustedes?", "en": "Guys, what do you (all) want?" },
+        { "text": "¿Ya se *van*?", "en": "Are you (all) leaving already?" }
+      ],
+      "notes": "*Vosotros* se entiende (por el cine, la Biblia, los libros de texto), pero no se usa en el habla cotidiana.",
+      "reviewed": false
+    },
+    {
+      "id": "ahorita",
+      "name_es": "Ahorita",
+      "name_en": "Ahorita ('right now' … or 'in a while')",
+      "regions": ["mexico", "caribbean"],
+      "description_es": "*Ahorita* es un diminutivo de *ahora*, pero su significado depende del contexto: puede ser «ahora mismo», «dentro de un rato» o incluso «hace un momento». En México, *ahorita vengo* significa «vuelvo pronto».",
+      "description_en": "*Ahorita* is a diminutive of *ahora*, but its meaning depends on context: 'right now', 'in a little while' or even 'a moment ago'. In Mexico, *ahorita vengo* means 'I'll be right back'.",
+      "examples": [
+        { "text": "*Ahorita* vengo.", "en": "I'll be back in a bit." },
+        { "text": "*Ahorita mismo* se lo traigo.", "en": "I'll bring it to you right away." },
+        { "text": "*Ahorita* no, joven.", "en": "Not right now (maybe later… maybe never), young man." }
+      ],
+      "notes": "En la República Dominicana y otras zonas del Caribe, *ahorita* tiende a significar «más tarde».",
+      "reviewed": false
+    },
+    {
+      "id": "diminutivos",
+      "name_es": "Diminutivos de cortesía",
+      "name_en": "Polite/affective diminutives",
+      "regions": ["mexico"],
+      "description_es": "En México los diminutivos en *-ito/-ita* son muy frecuentes y no solo indican tamaño: suavizan peticiones y expresan cortesía o afecto (*un cafecito*, *¿me espera tantito?*). También aparecen en adverbios: *ahorita*, *cerquita*, *rapidito*.",
+      "description_en": "In Mexico diminutives in *-ito/-ita* are very frequent and don't only mean 'small': they soften requests and express politeness or affection (*un cafecito*, *¿me espera tantito?* 'can you wait a sec?'). They also appear on adverbs: *ahorita*, *cerquita*, *rapidito*.",
+      "examples": [
+        { "text": "¿Me esperas *tantito*?", "en": "Can you wait a little bit?" },
+        { "text": "Está *cerquita*.", "en": "It's really close by." }
+      ],
+      "notes": "",
+      "reviewed": false
+    },
+    {
+      "id": "indefinido-hoy",
+      "name_es": "Pretérito indefinido también para hoy",
+      "name_en": "Simple preterite for events of today too",
+      "regions": ["mexico", "caribbean"],
+      "description_es": "En México (como en la mayor parte de América) se usa el pretérito indefinido para acciones terminadas, también si ocurrieron hoy: *Hoy desayuné chilaquiles*, *¿Ya comiste?*. El perfecto compuesto (*he estado*) se usa más para situaciones que continúan o se repiten hasta el presente.",
+      "description_en": "In Mexico (as in most of Latin America) the simple preterite is used for completed actions, even ones that happened today: *Hoy desayuné chilaquiles* 'I had chilaquiles for breakfast today', *¿Ya comiste?* 'Have you eaten yet?'. The present perfect (*he estado*) is used more for situations that continue or repeat up to the present.",
+      "examples": [
+        { "text": "Hoy *desayuné* chilaquiles.", "en": "I had chilaquiles for breakfast today." },
+        { "text": "Últimamente *he estado* muy ocupado.", "en": "Lately I've been very busy (and still am)." }
+      ],
+      "notes": "Ninguno de los dos sistemas es «más correcto»: son usos regionales distintos del mismo par de tiempos.",
+      "reviewed": false
+    },
+    {
+      "id": "vocales-debiles",
+      "name_es": "Vocales átonas debilitadas",
+      "name_en": "Weakened unstressed vowels",
+      "regions": ["mexico"],
+      "description_es": "En el español del centro de México, las vocales átonas (sobre todo en contacto con /s/) pueden reducirse, ensordecerse o casi desaparecer: *pues* → [ps], *antes* → [ants]. Lope Blanch las llamó «vocales caducas».",
+      "description_en": "In central Mexican Spanish, unstressed vowels (especially next to /s/) may be reduced, devoiced or almost disappear: *pues* → [ps], *antes* → [ants]. Lope Blanch called them 'vocales caducas'.",
+      "examples": [
+        { "text": "Pues sí.", "hint": "ps sí", "en": "Well, yes.", "ipa": "[ps ˈsi]" },
+        { "text": "antes", "hint": "ants", "en": "before", "ipa": "[ˈants]" }
+      ],
+      "notes": "El fenómeno también se da en el español andino.",
+      "reviewed": false
+    },
+    {
+      "id": "seseo",
+      "name_es": "Seseo",
+      "name_en": "Seseo (one /s/ for s, z, c)",
+      "regions": ["mexico", "caribbean"],
+      "description_es": "En toda América (y en Canarias y parte de Andalucía) las letras *s*, *z* y *c* (ante *e, i*) se pronuncian igual, con /s/. Por eso *casa* y *caza* suenan [ˈkasa].",
+      "description_en": "Throughout Latin America (and in the Canary Islands and part of Andalusia) the letters *s*, *z* and *c* (before *e, i*) are all pronounced the same, as /s/. So *casa* and *caza* both sound [ˈkasa].",
+      "examples": [
+        { "text": "el Zócalo", "en": "Mexico City's main square", "ipa": "[el ˈsokalo]" },
+        { "text": "cien / sien", "en": "one hundred / temple (of the head)", "ipa": "[ˈsjen]" }
+      ],
+      "notes": "",
+      "reviewed": false
+    },
+    {
+      "id": "s-plena",
+      "name_es": "/s/ final conservada",
+      "name_en": "Retained syllable-final /s/",
+      "regions": ["mexico"],
+      "description_es": "En el altiplano central de México, la /s/ a final de sílaba se pronuncia con claridad, incluso con fuerza: *los tacos* [los ˈtakos]. Es una de las diferencias más audibles con el español del Caribe.",
+      "description_en": "In Mexico's central highlands, syllable-final /s/ is pronounced clearly, even strongly: *los tacos* [los ˈtakos]. It is one of the most audible differences from Caribbean Spanish.",
+      "examples": [
+        { "text": "¿Cómo estás?", "en": "How are you?", "ipa": "[ˈkomo esˈtas]" }
+      ],
+      "notes": "En las costas de México (Veracruz, Tabasco, etc.) sí se oye aspiración de /s/.",
+      "reviewed": false
+    },
+    {
+      "id": "vocab-mexico",
+      "name_es": "Léxico mexicano",
+      "name_en": "Mexican vocabulary",
+      "regions": ["mexico"],
+      "description_es": "Algunas palabras y expresiones muy frecuentes en el centro de México.",
+      "description_en": "Some very common words and expressions in central Mexico.",
+      "examples": [
+        { "text": "¡Qué *padre*! / Está bien *chido*.", "en": "How cool! / It's really cool." },
+        { "text": "el *camión*", "en": "the (city) bus" },
+        { "text": "un *popote*", "en": "a drinking straw" },
+        { "text": "*manejar*", "en": "to drive" },
+        { "text": "¡*Órale*!", "en": "OK! / Wow! / Come on! (depends on context)" },
+        { "text": "*güey* (muy informal)", "en": "dude, man (very informal)" },
+        { "text": "*Nomás* quiero uno.", "en": "I just want one." }
+      ],
+      "notes": "",
+      "reviewed": false
+    },
+    {
+      "id": "s-aspiracion",
+      "name_es": "Aspiración y elisión de /s/",
+      "name_en": "Aspiration and deletion of /s/",
+      "regions": ["caribbean"],
+      "description_es": "En el Caribe la /s/ a final de sílaba suele pronunciarse como una aspiración [h] o desaparecer: *los amigos* → [loh aˈmiɣo] o [lo aˈmiɣo]. El plural y la persona se recuperan por el contexto: el artículo, el verbo, la situación.",
+      "description_en": "In the Caribbean, syllable-final /s/ is often pronounced as an aspiration [h] or dropped: *los amigos* → [loh aˈmiɣo] or [lo aˈmiɣo]. Plural and person are recovered from context: the article, the verb, the situation.",
+      "examples": [
+        { "text": "¿Cómo estás?", "hint": "¿cómo ehtá?", "en": "How are you?", "ipa": "[ˈkomo ehˈta]" },
+        { "text": "los amigos", "hint": "loh amigo", "en": "the friends", "ipa": "[loh aˈmiɣo]" }
+      ],
+      "notes": "También ocurre en Andalucía, Canarias, las costas de Colombia y Venezuela y gran parte del Cono Sur. Es más frecuente en el habla espontánea que en la lectura o en contextos formales.",
+      "reviewed": false
+    },
+    {
+      "id": "vocab-caribe",
+      "name_es": "Léxico caribeño",
+      "name_en": "Caribbean vocabulary",
+      "regions": ["caribbean"],
+      "description_es": "Algunas palabras frecuentes en Cuba, Puerto Rico y la República Dominicana.",
+      "description_en": "Some common words in Cuba, Puerto Rico and the Dominican Republic.",
+      "examples": [
+        { "text": "la *guagua* (Cuba, P. R., R. D.; también Canarias)", "en": "the bus" },
+        { "text": "¿Qué *bolá*, *asere*? (Cuba)", "en": "What's up, buddy?" },
+        { "text": "*janguear* (P. R.)", "en": "to hang out" },
+        { "text": "¡Qué *chévere*!", "en": "How cool!" },
+        { "text": "esa *vaina* (R. D.)", "en": "that thing / that stuff" },
+        { "text": "un *chin* (R. D., P. R.)", "en": "a little bit" },
+        { "text": "el *zafacón* (P. R., R. D.)", "en": "the trash can" }
+      ],
+      "notes": "En el Caribe *coger* es neutro (*coger la guagua*), como en España.",
+      "reviewed": false
+    },
+    {
+      "id": "jota-aspirada",
+      "name_es": "Jota aspirada",
+      "name_en": "Aspirated jota",
+      "regions": ["caribbean"],
+      "description_es": "En el Caribe la *j* (y la *g* ante *e, i*) suele pronunciarse como una aspiración suave, [h], parecida a la *h* inglesa de *house*.",
+      "description_en": "In the Caribbean *j* (and *g* before *e, i*) is usually pronounced as a soft aspiration, [h], similar to English *h* in *house*.",
+      "examples": [
+        { "text": "Juan", "ipa": "[hwan]" },
+        { "text": "coger", "ipa": "[koˈheɾ]" }
+      ],
+      "notes": "También en Andalucía, Canarias, Centroamérica y Colombia, entre otras zonas.",
+      "reviewed": false
+    },
+    {
+      "id": "n-velar",
+      "name_es": "Velarización de /n/ final",
+      "name_en": "Velarized final /n/",
+      "regions": ["caribbean"],
+      "description_es": "La /n/ a final de palabra se pronuncia velar, [ŋ] (como la *ng* inglesa de *sing*): *pan* [paŋ], *lechón* [leˈtʃoŋ].",
+      "description_en": "Word-final /n/ is pronounced as a velar [ŋ] (like English *ng* in *sing*): *pan* [paŋ], *lechón* [leˈtʃoŋ].",
+      "examples": [
+        { "text": "pan con lechón", "en": "roast pork sandwich", "ipa": "[ˈpaŋ koŋ leˈtʃoŋ]" }
+      ],
+      "notes": "También en Andalucía, Canarias, Centroamérica y los Andes, entre otras zonas.",
+      "reviewed": false
+    },
+    {
+      "id": "preguntas-sin-inversion",
+      "name_es": "Preguntas sin inversión",
+      "name_en": "Questions without inversion",
+      "regions": ["caribbean"],
+      "description_es": "En el español caribeño es frecuente que el sujeto pronominal aparezca antes del verbo en las preguntas con palabra interrogativa: *¿Qué tú quieres?* en lugar de *¿Qué quieres (tú)?*.",
+      "description_en": "In Caribbean Spanish the subject pronoun often comes before the verb in wh-questions: *¿Qué tú quieres?* instead of *¿Qué quieres (tú)?* 'What do you want?'.",
+      "examples": [
+        { "text": "¿Qué *tú quieres*?", "en": "What do you want?" },
+        { "text": "¿Dónde *tú vives*?", "en": "Where do you live?" }
+      ],
+      "notes": "Es especialmente común con *tú*.",
+      "reviewed": false
+    },
+    {
+      "id": "pronombres-explicitos",
+      "name_es": "Pronombres sujeto explícitos",
+      "name_en": "Overt subject pronouns",
+      "regions": ["caribbean"],
+      "description_es": "El español caribeño usa los pronombres sujeto (*yo, tú, él…*) con más frecuencia que otras variedades, y también ante infinitivo: *antes de yo llegar*, *para tú entender*. Se ha propuesto que esto compensa la pérdida de la /s/ (*tú canta(s)* ≈ *él canta*), aunque los estudios no coinciden del todo.",
+      "description_en": "Caribbean Spanish uses subject pronouns (*yo, tú, él…*) more often than other varieties, also before infinitives: *antes de yo llegar* 'before I arrive(d)', *para tú entender* 'so that you understand'. It has been proposed that this compensates for /s/ loss (*tú canta(s)* ≈ *él canta*), though studies don't fully agree.",
+      "examples": [
+        { "text": "*Yo* creo que *tú* no sabes.", "en": "I think you don't know." },
+        { "text": "Llámame antes de *tú* salir.", "en": "Call me before you leave." }
+      ],
+      "notes": "",
+      "reviewed": false
+    },
+    {
+      "id": "liquidas",
+      "name_es": "Neutralización de /r/ y /l/",
+      "name_en": "Neutralization of /r/ and /l/",
+      "regions": ["caribbean"],
+      "description_es": "A final de sílaba, /r/ y /l/ pueden confundirse o cambiar, de forma distinta en cada país. En Puerto Rico es común la lateralización (*puerta* → [ˈpwelta]); en el occidente de Cuba, la asimilación a la consonante siguiente (*puerta* → [ˈpwetːa]); en el Cibao dominicano, la vocalización (*por favor* → [poi̯ faˈβoi̯]).",
+      "description_en": "At the end of a syllable, /r/ and /l/ may merge or change, differently in each country. In Puerto Rico lateralization is common (*puerta* → [ˈpwelta]); in western Cuba, assimilation to the next consonant (*puerta* → [ˈpwetːa]); in the Dominican Cibao, vocalization (*por favor* → [poi̯ faˈβoi̯]).",
+      "examples": [
+        { "text": "puerta (P. R.)", "hint": "puelta", "ipa": "[ˈpwelta]" },
+        { "text": "puerta (La Habana)", "hint": "puetta", "ipa": "[ˈpwetːa]" },
+        { "text": "por favor (Cibao)", "hint": "poi favoi", "ipa": "[poi̯ faˈβoi̯]" }
+      ],
+      "notes": "En Puerto Rico también se oye una *erre* velar o uvular en *carro*, *Rico*: [ˈkaʀo] ~ [ˈkaxo].",
+      "reviewed": false
+    },
+    {
+      "id": "ello-expletivo",
+      "name_es": "*Ello* expletivo",
+      "name_en": "Expletive *ello*",
+      "regions": ["caribbean"],
+      "description_es": "En el español dominicano, sobre todo entre hablantes mayores y rurales del Cibao, aparece *ello* como sujeto «vacío», sin significado propio, parecido al *it* o *there* del inglés: *Ello hay dulces* (= Hay dulces).",
+      "description_en": "In Dominican Spanish, especially among older and rural speakers in the Cibao, *ello* appears as a 'dummy' subject with no meaning of its own, similar to English *it* or *there*: *Ello hay dulces* 'There are sweets'.",
+      "examples": [
+        { "text": "*Ello* hay mucha gente aquí.", "en": "There are a lot of people here." },
+        { "text": "*Ello* es fácil llegar.", "en": "It's easy to get there." }
+      ],
+      "notes": "Documentado por Henríquez Ureña (1940) y estudiado más recientemente por Toribio, entre otros.",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "encounters": [
+    {
+      "id": "mx-01-hostal",
+      "title": "En el hostal",
+      "setting_es": "Acabas de registrarte en un hostal de la colonia Roma y vas hacia las escaleras. Doña Lupe, la recepcionista, te llama.",
+      "setting_en": "You've just checked in at a hostel in the Roma neighbourhood and you're heading to the stairs. Doña Lupe, the receptionist, calls after you.",
+      "features": ["mande"],
+      "lines": [
+        { "speaker": "Doña Lupe", "text": "¡Oiga, disculpe!", "en": "Excuse me!" }
+      ],
+      "question": {
+        "type": "respond",
+        "prompt_es": "¿Qué le contestas a Doña Lupe para ser cortés?",
+        "prompt_en": "What do you answer Doña Lupe to be polite?",
+        "options": [
+          {
+            "text": "¿Mande?",
+            "en": "Yes? / How can I help?",
+            "correct": true,
+            "feedback_es": "¡Muy bien! Doña Lupe sonríe: «Se le olvidó su pasaporte en el mostrador».",
+            "feedback_en": "Well done! Doña Lupe smiles: 'You left your passport on the counter.'"
+          },
+          {
+            "text": "¿Qué?",
+            "en": "What?",
+            "correct": false,
+            "feedback_es": "Se entiende, pero en México un *¿Qué?* a secas puede sonar brusco, sobre todo con una persona mayor. Hay una forma más cortés y muy mexicana.",
+            "feedback_en": "It's understood, but in Mexico a bare *¿Qué?* can sound abrupt, especially with an older person. There's a more polite, very Mexican option."
+          },
+          {
+            "text": "¿Vale?",
+            "en": "OK?",
+            "correct": false,
+            "feedback_es": "*Vale* es muy de España y significa «de acuerdo». Aquí no tiene sentido como respuesta a una llamada.",
+            "feedback_en": "*Vale* is very Spain-specific and means 'OK/agreed'. It doesn't work as an answer to someone calling you."
+          }
+        ]
+      },
+      "explanation_es": "*¿Mande?* (literalmente «¿qué me manda?») es la forma cortés de responder cuando te llaman o de pedir que repitan algo en México. Lo usan personas de todas las edades y clases sociales.",
+      "explanation_en": "*¿Mande?* (literally 'what do you command?') is the polite way to answer when someone calls you, or to ask someone to repeat something, in Mexico. People of all ages and social backgrounds use it.",
+      "reviewed": false
+    },
+    {
+      "id": "mx-02-taqueria",
+      "title": "En la taquería",
+      "setting_es": "Esa noche sales a cenar con Itzel y Beto, dos estudiantes que conociste en el hostal. Los tres se acercan a un puesto de tacos.",
+      "setting_en": "That night you go out to eat with Itzel and Beto, two students you met at the hostel. You all walk up to the taco stand.",
+      "features": ["ustedes"],
+      "lines": [
+        { "speaker": "Taquero", "text": "¿Qué van a querer, jóvenes? Hay de pastor, suadero y bistec.", "en": "What will you have, young folks? There's al pastor, suadero and steak.", "ipa": "[ˈke βan a keˈɾeɾ ˈxoβenes | ˈaj ðe pasˈtoɾ swaˈðeɾo i βisˈtek]" }
+      ],
+      "question": {
+        "type": "respond",
+        "prompt_es": "Quieres preguntarles a Itzel y a Beto qué van a pedir. ¿Qué les dices?",
+        "prompt_en": "You want to ask Itzel and Beto what they're going to order. What do you say to them?",
+        "options": [
+          {
+            "text": "¿Y ustedes qué quieren?",
+            "en": "And what do you guys want?",
+            "correct": true,
+            "feedback_es": "¡Exacto! En México *ustedes* es el plural para todos, también para los amigos.",
+            "feedback_en": "Exactly! In Mexico *ustedes* is the plural for everyone, friends included."
+          },
+          {
+            "text": "¿Y vosotros qué queréis?",
+            "en": "And what do you guys want? (Spain)",
+            "correct": false,
+            "feedback_es": "Itzel se ríe: «¡Qué español hablas!». Se entiende, pero en México *vosotros* no se usa en el habla diaria.",
+            "feedback_en": "Itzel laughs: 'You sound so Spanish!' It's understood, but *vosotros* isn't used in everyday speech in Mexico."
+          },
+          {
+            "text": "¿Y usted qué quiere?",
+            "en": "And what do you (formal, singular) want?",
+            "correct": false,
+            "feedback_es": "*Usted* es singular, y les estás hablando a dos personas. Además, con amigos de tu edad sonaría muy formal.",
+            "feedback_en": "*Usted* is singular, and you're talking to two people. Also, with friends your age it would sound very formal."
+          }
+        ]
+      },
+      "explanation_es": "En toda América *ustedes* es el único plural de segunda persona, con verbos en tercera persona plural (*quieren*, *van*). El taquero también lo usa: *¿Qué van a querer?*. Fíjate en el saludo *jóvenes*: es una forma muy común de dirigirse a gente joven en México.",
+      "explanation_en": "Throughout Latin America *ustedes* is the only second-person plural, with third-person plural verbs (*quieren*, *van*). The taquero uses it too: *¿Qué van a querer?*. Note the address term *jóvenes*: a very common way to address young people in Mexico.",
+      "reviewed": false
+    },
+    {
+      "id": "mx-03-ahorita",
+      "title": "Ahorita vengo",
+      "setting_es": "Ya tienen sus tacos. Itzel se levanta de repente.",
+      "setting_en": "You all have your tacos. Itzel suddenly gets up.",
+      "features": ["ahorita", "diminutivos"],
+      "lines": [
+        { "speaker": "Itzel", "text": "¿Me esperas *tantito*? *Ahorita* vengo, voy por unas aguas frescas.", "en": "Can you wait a sec? I'll be right back, I'm going to get some aguas frescas." }
+      ],
+      "question": {
+        "type": "interpret",
+        "prompt_es": "¿Qué va a hacer Itzel?",
+        "prompt_en": "What is Itzel going to do?",
+        "options": [
+          {
+            "text": "Va a ir por bebidas y va a volver dentro de un rato.",
+            "en": "She's going to get drinks and will be back in a bit.",
+            "correct": true,
+            "feedback_es": "¡Eso es! *Ahorita vengo* = «vuelvo pronto», y *tantito* = «un poquito».",
+            "feedback_en": "That's it! *Ahorita vengo* = 'I'll be back soon', and *tantito* = 'a little bit'."
+          },
+          {
+            "text": "Acaba de volver con las bebidas.",
+            "en": "She has just come back with the drinks.",
+            "correct": false,
+            "feedback_es": "Todavía no: Itzel se acaba de levantar y *va por* las aguas.",
+            "feedback_en": "Not yet: Itzel has just stood up and is *going to get* the drinks."
+          },
+          {
+            "text": "Se va a su casa y no piensa volver esta noche.",
+            "en": "She's going home and doesn't plan to come back tonight.",
+            "correct": false,
+            "feedback_es": "*Ahorita* es elástico, pero *ahorita vengo* significa «vuelvo enseguida». Además, te pide que la esperes.",
+            "feedback_en": "*Ahorita* is stretchy, but *ahorita vengo* means 'I'll be right back'. Besides, she asks you to wait for her."
+          }
+        ]
+      },
+      "explanation_es": "*Ahorita* puede significar «ahora mismo», «dentro de un rato» o «hace un momento», según el contexto. Los diminutivos como *tantito*, *ahorita* o *cerquita* suavizan lo que se dice y son muy típicos del español mexicano.",
+      "explanation_en": "*Ahorita* can mean 'right now', 'in a little while' or 'a moment ago', depending on context. Diminutives like *tantito*, *ahorita* or *cerquita* soften what's said and are very typical of Mexican Spanish.",
+      "reviewed": false
+    },
+    {
+      "id": "mx-04-desayuno",
+      "title": "¿Ya comiste?",
+      "setting_es": "A la mañana siguiente, Beto te encuentra en la cocina del hostal.",
+      "setting_en": "The next morning, Beto runs into you in the hostel kitchen.",
+      "features": ["indefinido-hoy", "vocales-debiles"],
+      "lines": [
+        { "speaker": "Beto", "text": "¿Ya *comiste*? Pues yo hoy *desayuné* unos chilaquiles bien ricos.", "hint": "…ps yo hoy…", "en": "Have you eaten yet? Well, I had some really tasty chilaquiles for breakfast today.", "ipa": "[ʝa koˈmiste | ps ʝo oj ðesaʝuˈne ˈunos tʃilaˈkiles ˈβjen ˈrikos]" }
+      ],
+      "question": {
+        "type": "identify",
+        "prompt_es": "Beto dice *hoy desayuné*, y no *hoy he desayunado* como Lucía en Madrid. ¿Qué observas?",
+        "prompt_en": "Beto says *hoy desayuné*, not *hoy he desayunado* like Lucía in Madrid. What do you notice?",
+        "options": [
+          {
+            "text": "En México se usa normalmente el pretérito indefinido también para hechos de hoy.",
+            "en": "In Mexico the simple preterite is normally used for events of today too.",
+            "correct": true,
+            "feedback_es": "Correcto. Es el uso habitual en México y en la mayor parte de América.",
+            "feedback_en": "Correct. This is the usual pattern in Mexico and most of Latin America."
+          },
+          {
+            "text": "Beto comete un error: debería decir *he desayunado*.",
+            "en": "Beto is making a mistake: he should say *he desayunado*.",
+            "correct": false,
+            "feedback_es": "No es un error: son dos sistemas regionales igual de válidos. Lo «raro» en México sería usar *he desayunado* para esta mañana.",
+            "feedback_en": "It's not a mistake: these are two equally valid regional systems. What would sound 'odd' in Mexico is *he desayunado* for this morning."
+          },
+          {
+            "text": "*Desayuné* es una forma de futuro.",
+            "en": "*Desayuné* is a future form.",
+            "correct": false,
+            "feedback_es": "*Desayuné* es pretérito (pasado). El futuro sería *desayunaré*.",
+            "feedback_en": "*Desayuné* is preterite (past). The future would be *desayunaré*."
+          }
+        ]
+      },
+      "explanation_es": "En México se dice *¿Ya comiste?*, *Hoy desayuné…*, mientras que en Madrid sería más normal *¿Ya has comido?*, *Hoy he desayunado…*. Fíjate también en cómo Beto pronuncia *pues*: casi [ps]. En el centro de México las vocales átonas cerca de /s/ se debilitan mucho.",
+      "explanation_en": "In Mexico people say *¿Ya comiste?*, *Hoy desayuné…*, while in Madrid *¿Ya has comido?*, *Hoy he desayunado…* would be more usual. Notice also how Beto says *pues*: almost [ps]. In central Mexico, unstressed vowels next to /s/ weaken a lot.",
+      "reviewed": false
+    },
+    {
+      "id": "mx-05-zocalo",
+      "title": "En el Zócalo",
+      "setting_es": "Pasean por el Zócalo, la gran plaza del centro histórico. Beto está entusiasmado.",
+      "setting_en": "You're all strolling through the Zócalo, the huge square in the historic centre. Beto is excited.",
+      "features": ["vocab-mexico", "seseo", "s-plena"],
+      "lines": [
+        { "speaker": "Beto", "text": "¡Qué *padre* está el Zócalo! Oye, ¿tomamos un *camión* a Coyoacán o vamos en metro?", "en": "The Zócalo is so cool! Hey, shall we take a bus to Coyoacán or go by metro?", "ipa": "[ˈke ˈpaðɾe esˈta el ˈsokalo | ˈoʝe toˈmamos un kaˈmjon a koʝoaˈkan o ˈβamos em ˈmetɾo]" },
+        { "speaker": "Itzel", "text": "El camión nos deja *cerquita*. ¡*Órale*, vamos!", "en": "The bus drops us really close. Come on, let's go!" }
+      ],
+      "question": {
+        "type": "interpret",
+        "prompt_es": "¿Qué propone Beto?",
+        "prompt_en": "What does Beto suggest?",
+        "options": [
+          {
+            "text": "Ir a Coyoacán en autobús o en metro.",
+            "en": "Go to Coyoacán by bus or by metro.",
+            "correct": true,
+            "feedback_es": "¡Sí! En México, *camión* es también el autobús urbano.",
+            "feedback_en": "Yes! In Mexico, *camión* also means the city bus."
+          },
+          {
+            "text": "Alquilar un camión de mudanzas para ir a Coyoacán.",
+            "en": "Rent a moving truck to go to Coyoacán.",
+            "correct": false,
+            "feedback_es": "Ja, ja. *Camión* también puede ser un vehículo de carga, pero aquí hablan de transporte público.",
+            "feedback_en": "Ha ha. *Camión* can also be a truck, but here they're talking about public transport."
+          },
+          {
+            "text": "Ir a Coyoacán a ver a su padre.",
+            "en": "Go to Coyoacán to see his father.",
+            "correct": false,
+            "feedback_es": "*¡Qué padre!* no tiene nada que ver con la familia: significa «¡Qué genial!».",
+            "feedback_en": "*¡Qué padre!* has nothing to do with family: it means 'How cool!'."
+          }
+        ]
+      },
+      "explanation_es": "Léxico mexicano: *camión* (autobús), *padre* (genial), *órale* (¡vamos!, ¡de acuerdo!). Escucha también *Zócalo*: con seseo suena [ˈsokalo], no [ˈθokalo] como en Madrid. Y la /s/ final de *vamos* o *tomamos* se oye clarísima, algo típico del altiplano mexicano.",
+      "explanation_en": "Mexican vocabulary: *camión* (bus), *padre* (cool), *órale* (come on!, OK!). Listen to *Zócalo* too: with seseo it sounds [ˈsokalo], not [ˈθokalo] as in Madrid. And the final /s/ of *vamos* or *tomamos* is crystal clear, typical of the Mexican highlands.",
+      "reviewed": false
+    }
+  ]
+}
