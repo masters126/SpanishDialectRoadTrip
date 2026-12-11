@@ -1,0 +1,436 @@
+{
+  "conversations": [
+    {
+      "id": "hab-1",
+      "town": "habana",
+      "title": "Tremenda máquina",
+      "scene": "malecon",
+      "partner": "Yuniel",
+      "start": "a",
+      "favor": { "type": "fuel", "amount": 2, "text_es": "Yuniel conoce a un primo con una gasolinera: ¡te llena un poco el tanque!", "text_en": "Yuniel has a cousin with a gas station: he tops up your tank!" },
+      "nodes": {
+        "a": {
+          "type": "say",
+          "lines": [
+            { "speaker": "Yuniel", "text": "¡Qué bolá, asere! ¡Tremenda máquina tienes ahí!", "en": "What's up, buddy! That's some car you've got there!" }
+          ],
+          "next": "b"
+        },
+        "b": {
+          "type": "listen",
+          "line": { "speaker": "Yuniel", "text": "¡Qué bolá, asere! ¡Tremenda máquina tienes ahí!" },
+          "prompt_es": "Toca la palabra con la que Yuniel se refiere a tu furgoneta.",
+          "prompt_en": "Tap the word Yuniel uses for your van.",
+          "targets": ["máquina"],
+          "feature": "vocab-caribe",
+          "right_es": "¡Eso! En Cuba, *máquina* es un carro.",
+          "right_en": "Yes! In Cuba, *máquina* means a car.",
+          "why_es": "En el español cubano coloquial, *máquina* se usa para 'carro, automóvil'. Los carros antiguos que funcionan como taxis colectivos se llaman *almendrones*.",
+          "why_en": "In colloquial Cuban Spanish, *máquina* is used for 'car'. The old cars that work as shared taxis are called *almendrones*.",
+          "hint_es": "Pista: es un sustantivo femenino… y no es *asere*.",
+          "next": "c"
+        },
+        "c": {
+          "type": "talk",
+          "lines": [{ "speaker": "Yuniel", "text": "¿Y pa' dónde vas con ella?", "en": "And where are you heading with it?" }],
+          "prompt_es": "¿Qué le contestas a Yuniel?",
+          "prompt_en": "What do you answer Yuniel?",
+          "choices": [
+            {
+              "text": "Voy a recorrer el Caribe. ¿Me recomiendas algo, asere?",
+              "en": "I'm touring the Caribbean. Any recommendations, buddy?",
+              "trust": 1,
+              "reply": [{ "speaker": "Yuniel", "text": "¡Claro! Primero, una vuelta por el Malecón. ¡Dale, arranca!", "en": "Sure! First, a spin along the Malecón. Go on, start her up!" }],
+              "note_es": "Le devuelves el *asere*: ¡cae muy bien!",
+              "note_en": "You return the *asere*: that goes down well!",
+              "next": "end"
+            },
+            {
+              "text": "Voy a coger la guagua para el centro.",
+              "en": "I'm going to catch the bus downtown.",
+              "trust": 0,
+              "reply": [{ "speaker": "Yuniel", "text": "¿La guagua? ¡Si tienes tremenda máquina, asere! 😂", "en": "The bus? You've got an awesome car, buddy! 😂" }],
+              "note_es": "*Guagua* es el autobús… pero tú tienes furgoneta.",
+              "note_en": "*Guagua* is the bus… but you have a van.",
+              "next": "end"
+            },
+            {
+              "text": "¿Una máquina? No, es una furgoneta, no una máquina de café.",
+              "en": "A machine? No, it's a van, not a coffee machine.",
+              "trust": 0,
+              "reply": [{ "speaker": "Yuniel", "text": "¡Ja! Aquí a los carros les decimos máquinas, compay.", "en": "Ha! Here we call cars 'máquinas', pal." }],
+              "note_es": "En Cuba *máquina* = carro.",
+              "note_en": "In Cuba *máquina* = car.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "type": "end",
+          "lines": [{ "speaker": "Yuniel", "text": "Oye, esa furgoneta tiene cara de haber viajado mucho…", "en": "Hey, that van looks like it's travelled a lot…" }]
+        }
+      },
+      "reviewed": false
+    },
+    {
+      "id": "hab-2",
+      "town": "habana",
+      "title": "En el paladar",
+      "scene": "paladar",
+      "partner": "Mercedes",
+      "start": "a",
+      "favor": { "type": "clue", "text_es": "Mercedes te da un consejo: «Aquí en La Habana, cuando la /r/ va antes de otra consonante, muchos la *pegamo'* a esa consonante: *pue[tː]a*. En Puerto Rico suena *puelta*, y en el Cibao, *pueita*.»", "text_en": "Mercedes gives you a tip: 'Here in Havana, when /r/ comes before another consonant, many of us *glue* it onto that consonant: *pue[tː]a*. In Puerto Rico it sounds like *puelta*, and in the Cibao, *pueita*.'" },
+      "nodes": {
+        "a": {
+          "type": "say",
+          "lines": [
+            { "speaker": "Mercedes", "text": "Buena' tarde'. Bienvenido' al paladar.", "en": "Good afternoon. Welcome to the paladar (family-run restaurant)." },
+            { "speaker": "Mercedes", "text": "¿Qué tú quiere' comer? Hay congrí, yuca con mojo y tostone'.", "en": "What do you want to eat? There's congrí (rice and black beans), cassava with mojo and fried plantains." }
+          ],
+          "next": "b"
+        },
+        "b": {
+          "type": "listen",
+          "line": { "speaker": "Mercedes", "text": "¿Qué tú quiere' comer?" },
+          "prompt_es": "En esta pregunta hay una palabra en un orden distinto al de otras variedades. Tócala.",
+          "prompt_en": "One word in this question is in a different order from other varieties. Tap it.",
+          "targets": ["tú"],
+          "feature": "preguntas-sin-inversion",
+          "right_es": "¡Bien! *¿Qué tú quieres?*: el sujeto va antes del verbo.",
+          "right_en": "Nice! *¿Qué tú quieres?*: the subject comes before the verb.",
+          "why_es": "En el español caribeño es muy frecuente no invertir sujeto y verbo en las preguntas con palabra interrogativa: *¿Qué tú quieres?* en lugar de *¿Qué quieres tú?*. Es especialmente común con *tú*.",
+          "why_en": "In Caribbean Spanish it's very common not to invert subject and verb in wh-questions: *¿Qué tú quieres?* instead of *¿Qué quieres tú?*. It's especially common with *tú*.",
+          "hint_es": "Pista: es un pronombre.",
+          "next": "c"
+        },
+        "c": {
+          "type": "talk",
+          "prompt_es": "¿Qué pides?",
+          "prompt_en": "What do you order?",
+          "choices": [
+            {
+              "text": "El congrí con tostones, por favor.",
+              "en": "The congrí with fried plantains, please.",
+              "trust": 1,
+              "reply": [{ "speaker": "Mercedes", "text": "¡Buena elección! Ahorita te lo traigo.", "en": "Good choice! I'll bring it right away." }],
+              "note_es": "Pides algo del menú: Mercedes está encantada.",
+              "note_en": "You order from the menu: Mercedes is delighted.",
+              "next": "end"
+            },
+            {
+              "text": "Para mí, unos tacos al pastor.",
+              "en": "Some tacos al pastor for me.",
+              "trust": 0,
+              "reply": [{ "speaker": "Mercedes", "text": "Ay, cariño, aquí no hay taco'. ¿Te pongo congrí?", "en": "Oh, honey, there are no tacos here. Shall I get you some congrí?" }],
+              "note_es": "Los tacos al pastor son de México.",
+              "note_en": "Tacos al pastor are from Mexico.",
+              "next": "end"
+            },
+            {
+              "text": "¿Me pones un zumo de naranja?",
+              "en": "Can I have an orange juice? (Spain word)",
+              "trust": 0,
+              "reply": [{ "speaker": "Mercedes", "text": "¿Un zumo? ¡Ah, un jugo! Sí, de naranja hay.", "en": "A 'zumo'? Oh, a juice! Yes, we have orange." }],
+              "note_es": "*Zumo* es de España; en el Caribe se dice *jugo*.",
+              "note_en": "*Zumo* is Spain; in the Caribbean it's *jugo*.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "type": "end",
+          "lines": [{ "speaker": "Mercedes", "text": "Esta noche pon *Radio Medianoche*. Dicen que una mujer llama buscando algo…", "en": "Tonight, put on *Radio Medianoche*. They say a woman calls in looking for something…" }]
+        }
+      },
+      "reviewed": false
+    },
+    {
+      "id": "sj-1",
+      "town": "sanjuan",
+      "title": "¡Wepa!",
+      "scene": "sanjuan",
+      "partner": "Jeanette",
+      "start": "a",
+      "favor": { "type": "clue", "text_es": "Jeanette te da un consejo: «Pa' saber de qué isla es alguien, la /s/ no te sirve: la aspiramo' en las tre' islas. Fíjate en la /r/ y en las palabras de cada sitio.»", "text_en": "Jeanette gives you a tip: 'To tell which island someone's from, /s/ won't help: we aspirate it on all three islands. Listen to the /r/ and to each place's words.'" },
+      "nodes": {
+        "a": {
+          "type": "say",
+          "lines": [
+            { "speaker": "Jeanette", "text": "¡Wepa! ¡Al fin llegaste! Parquea el carro ahí, que esta noche vamo' a janguear.", "en": "Woo-hoo! You finally made it! Park the car there, because tonight we're going out." }
+          ],
+          "next": "b"
+        },
+        "b": {
+          "type": "listen",
+          "line": { "speaker": "Jeanette", "text": "Parquea el carro ahí, que esta noche vamo' a janguear." },
+          "prompt_es": "Toca una palabra que viene del inglés.",
+          "prompt_en": "Tap a word that comes from English.",
+          "targets": ["janguear", "parquea"],
+          "feature": "vocab-caribe",
+          "right_es": "¡Sí! *Janguear* (de *hang out*) y *parquear* (de *park*) vienen del inglés.",
+          "right_en": "Yes! *Janguear* (from *hang out*) and *parquear* (from *park*) come from English.",
+          "why_es": "El español de Puerto Rico tiene muchos préstamos del inglés por el contacto entre las dos lenguas. *Janguear* es muy típico de la isla; *parquear* se usa en muchas zonas de América.",
+          "why_en": "Puerto Rican Spanish has many loans from English because of contact between the two languages. *Janguear* is very typical of the island; *parquear* is used in many parts of Latin America.",
+          "hint_es": "Pista: hay dos posibles. Una significa 'salir a divertirse'.",
+          "next": "c"
+        },
+        "c": {
+          "type": "talk",
+          "lines": [{ "speaker": "Jeanette", "text": "¿Qué tú quiere' hacer primero?", "en": "What do you want to do first?" }],
+          "prompt_es": "¿Qué le dices a Jeanette?",
+          "prompt_en": "What do you say to Jeanette?",
+          "choices": [
+            {
+              "text": "¡Vamos a janguear! ¡Qué chévere!",
+              "en": "Let's go out! How cool!",
+              "trust": 1,
+              "reply": [{ "speaker": "Jeanette", "text": "¡Eso! ¡Ya tú hablas como boricua!", "en": "That's it! You already sound like a Puerto Rican!" }],
+              "note_es": "Usas sus palabras: *janguear* y *chévere*.",
+              "note_en": "You use her words: *janguear* and *chévere*.",
+              "next": "end"
+            },
+            {
+              "text": "¿Janguear? ¿Eso se come?",
+              "en": "Janguear? Is that something you eat?",
+              "trust": 0,
+              "reply": [{ "speaker": "Jeanette", "text": "¡Ja, ja! No, janguear e' salir, pasarla bien.", "en": "Ha ha! No, 'janguear' means going out, having a good time." }],
+              "note_es": "*Janguear* = salir a divertirse.",
+              "note_en": "*Janguear* = to go out and have fun.",
+              "next": "end"
+            },
+            {
+              "text": "Prefiero quedarme en el hostal con el ordenador.",
+              "en": "I'd rather stay at the hostel with my computer. (Spain word)",
+              "trust": 0,
+              "reply": [{ "speaker": "Jeanette", "text": "¿El ordenador? ¡Qué español tú suena'! Aquí decimo' computadora.", "en": "The 'ordenador'? You sound so Spanish! Here we say 'computadora'." }],
+              "note_es": "*Ordenador* es de España; aquí, *computadora*.",
+              "note_en": "*Ordenador* is Spain; here, *computadora*.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "type": "end",
+          "lines": [{ "speaker": "Jeanette", "text": "Oye, ¿tú escucha' *Radio Medianoche*? Esa mujer que llama me tiene intrigada.", "en": "Hey, do you listen to *Radio Medianoche*? That woman who calls in has me intrigued." }]
+        }
+      },
+      "reviewed": false
+    },
+    {
+      "id": "sj-2",
+      "town": "sanjuan",
+      "title": "El taller",
+      "scene": "taller",
+      "partner": "Don Wilfredo",
+      "start": "a",
+      "favor": { "type": "fuel", "amount": 3, "text_es": "Don Wilfredo te llena el tanque «por la historia de esta guagua».", "text_en": "Don Wilfredo fills your tank 'for this van's history'." },
+      "nodes": {
+        "a": {
+          "type": "say",
+          "lines": [
+            { "speaker": "Don Wilfredo", "text": "A ver… Esa puelta de atrá' no cierra bien.", "hint": "puelta = puerta", "en": "Let's see… That back door doesn't close properly." }
+          ],
+          "next": "b"
+        },
+        "b": {
+          "type": "listen",
+          "line": { "speaker": "Don Wilfredo", "text": "Esa puelta de atrá' no cierra bien." },
+          "prompt_es": "Toca la palabra en la que una /r/ suena como [l].",
+          "prompt_en": "Tap the word where an /r/ sounds like [l].",
+          "targets": ["puelta"],
+          "feature": "liquidas",
+          "right_es": "¡Exacto! *Puelta* = *puerta*: lateralización de la /r/.",
+          "right_en": "Exactly! *Puelta* = *puerta*: lateralization of /r/.",
+          "why_es": "En Puerto Rico la /r/ a final de sílaba se pronuncia a menudo como [l]: *puerta* → *puelta*, *por favor* → *pol favol*. En La Habana sería más bien *pue[tː]a* y en el Cibao *pueita*.",
+          "why_en": "In Puerto Rico, syllable-final /r/ is often pronounced as [l]: *puerta* → *puelta*, *por favor* → *pol favol*. In Havana it would be more like *pue[tː]a*, and in the Cibao *pueita*.",
+          "hint_es": "Pista: es la parte del carro que no cierra.",
+          "next": "c"
+        },
+        "c": {
+          "type": "talk",
+          "lines": [{ "speaker": "Don Wilfredo", "text": "Te la arreglo. ¿La quieres pa' hoy o pa' mañana?", "en": "I'll fix it. Do you want it today or tomorrow?" }],
+          "prompt_es": "¿Qué le contestas?",
+          "prompt_en": "What do you answer?",
+          "choices": [
+            {
+              "text": "Para hoy, por favor. Mañana salgo hacia la próxima isla.",
+              "en": "Today, please. Tomorrow I'm off to the next island.",
+              "trust": 1,
+              "reply": [{ "speaker": "Don Wilfredo", "text": "Dale, te la tengo pa' la tarde.", "en": "Sure, I'll have it ready for you this afternoon." }],
+              "note_es": "Claro y amable: Don Wilfredo se pone a trabajar.",
+              "note_en": "Clear and friendly: Don Wilfredo gets to work.",
+              "next": "end"
+            },
+            {
+              "text": "¿Cuánto cuesta? ¿Aceptan pesos mexicanos?",
+              "en": "How much is it? Do you take Mexican pesos?",
+              "trust": 0,
+              "reply": [{ "speaker": "Don Wilfredo", "text": "¿Pesos? Aquí usamo' dólare', mi pana.", "en": "Pesos? Here we use dollars, buddy." }],
+              "note_es": "Puerto Rico usa el dólar estadounidense.",
+              "note_en": "Puerto Rico uses the US dollar.",
+              "next": "end"
+            },
+            {
+              "text": "¿Puelta? Querrá decir *vuelta*, ¿no?",
+              "en": "'Puelta'? You mean 'vuelta' (turn), right?",
+              "trust": 0,
+              "reply": [{ "speaker": "Don Wilfredo", "text": "No, no: ¡la puelta! La que no cierra, mira.", "en": "No, no: the door! The one that won't close, look." }],
+              "note_es": "*Puelta* es *puerta* con la /r/ como [l].",
+              "note_en": "*Puelta* is *puerta* with /r/ as [l].",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "type": "end",
+          "lines": [{ "speaker": "Don Wilfredo", "text": "Esta guagua tiene historia… Se nota que alguien la quería mucho.", "en": "This van has a history… You can tell someone loved it a lot." }]
+        }
+      },
+      "reviewed": false
+    },
+    {
+      "id": "stg-1",
+      "town": "santiago",
+      "title": "En el colmado",
+      "scene": "colmado",
+      "partner": "Don Manuel",
+      "start": "a",
+      "favor": { "type": "clue", "text_es": "Don Manuel te da un consejo: «Las palabras de cada isla son las mejores pistas: *asere* es de Cuba, *janguear* de Puerto Rico y *vaina* de aquí. Y el *ello* ese, ¡eso es bien cibaeño!»", "text_en": "Don Manuel gives you a tip: 'Each island's words are the best clues: *asere* is from Cuba, *janguear* from Puerto Rico, and *vaina* from here. And that *ello* — that's very Cibao!'" },
+      "nodes": {
+        "a": {
+          "type": "say",
+          "lines": [
+            { "speaker": "Don Manuel", "text": "Ello hay mucha gente hoy en el colmado. Siéntese y tome un chin de café, poi favoi.", "hint": "poi favoi = por favor", "en": "There are a lot of people at the store today. Have a seat and have a little coffee, please." }
+          ],
+          "next": "b"
+        },
+        "b": {
+          "type": "listen",
+          "line": { "speaker": "Don Manuel", "text": "Ello hay mucha gente hoy en el colmado." },
+          "prompt_es": "Toca la palabra que funciona como un sujeto «vacío», como el *it* o *there* del inglés.",
+          "prompt_en": "Tap the word that works as a 'dummy' subject, like English *it* or *there*.",
+          "targets": ["ello"],
+          "feature": "ello-expletivo",
+          "right_es": "¡Muy bien! *Ello hay mucha gente* = *Hay mucha gente*.",
+          "right_en": "Well done! *Ello hay mucha gente* = *There are a lot of people*.",
+          "why_es": "En el español dominicano, sobre todo entre hablantes mayores y rurales del Cibao, aparece *ello* como sujeto expletivo, sin significado propio: *Ello hay dulces*, *Ello es fácil llegar*.",
+          "why_en": "In Dominican Spanish, especially among older and rural speakers in the Cibao, *ello* appears as an expletive subject with no meaning of its own: *Ello hay dulces*, *Ello es fácil llegar*.",
+          "hint_es": "Pista: es la primera palabra.",
+          "next": "c"
+        },
+        "c": {
+          "type": "talk",
+          "lines": [{ "speaker": "Don Manuel", "text": "¿Le sirvo má' café?", "en": "Shall I pour you more coffee?" }],
+          "prompt_es": "¿Qué le contestas a Don Manuel?",
+          "prompt_en": "What do you answer Don Manuel?",
+          "choices": [
+            {
+              "text": "Un chin nada más, gracias.",
+              "en": "Just a little bit, thanks.",
+              "trust": 1,
+              "reply": [{ "speaker": "Don Manuel", "text": "¡Ja! ¡Ya usted habla como cibaeño!", "en": "Ha! You already talk like someone from the Cibao!" }],
+              "note_es": "*Un chin* = un poquito. ¡Le encanta!",
+              "note_en": "*Un chin* = a little bit. He loves it!",
+              "next": "end"
+            },
+            {
+              "text": "Sí, una taza grande, por favor.",
+              "en": "Yes, a big cup, please.",
+              "trust": 0,
+              "reply": [{ "speaker": "Don Manuel", "text": "¡Aquí está! Pero cuidado, que ese café e' fuerte.", "en": "Here you go! But careful, that coffee is strong." }],
+              "note_es": "Bien, aunque podrías haber usado *un chin*.",
+              "note_en": "Fine, though you could have said *un chin*.",
+              "next": "end"
+            },
+            {
+              "text": "¿Un chin? ¿Café de China?",
+              "en": "A 'chin'? Coffee from China?",
+              "trust": 0,
+              "reply": [{ "speaker": "Don Manuel", "text": "¡No, no! Un chin e' un poquito.", "en": "No, no! 'Un chin' means a little bit." }],
+              "note_es": "*Chin* no tiene nada que ver con China: es una cantidad pequeña.",
+              "note_en": "*Chin* has nothing to do with China: it's a small amount.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "type": "end",
+          "lines": [{ "speaker": "Don Manuel", "text": "Esa furgoneta verde… Me suena de algo. Pero ya estoy viejo pa' acordarme.", "en": "That green van… It rings a bell. But I'm too old to remember." }]
+        }
+      },
+      "reviewed": false
+    },
+    {
+      "id": "stg-2",
+      "town": "santiago",
+      "title": "El motoconcho",
+      "scene": "monumento",
+      "partner": "Yaneris",
+      "start": "a",
+      "favor": { "type": "fuel", "amount": 2, "text_es": "Yaneris te lleva a una bomba de gasolina barata: ¡llenas un poco el tanque!", "text_en": "Yaneris takes you to a cheap gas station: you top up your tank a bit!" },
+      "nodes": {
+        "a": {
+          "type": "say",
+          "lines": [
+            { "speaker": "Yaneris", "text": "¡Klk! Si quiere' te llevo al monumento, que la furgoneta no cabe por esa' calle'.", "hint": "klk = ¿qué lo que? (≈ ¿qué tal?)", "en": "Hey, what's up! If you want I'll take you to the monument, the van won't fit through those streets." }
+          ],
+          "next": "b"
+        },
+        "b": {
+          "type": "listen",
+          "line": { "speaker": "Yaneris", "text": "Si quiere' te llevo al monumento, que la furgoneta no cabe por esa' calle'." },
+          "prompt_es": "Toca una palabra en la que no se pronuncia la /s/ final.",
+          "prompt_en": "Tap a word where the final /s/ isn't pronounced.",
+          "targets": ["quiere'", "esa'", "calle'"],
+          "feature": "s-aspiracion",
+          "right_es": "¡Bien oído! La /s/ final se aspira o desaparece.",
+          "right_en": "Good ear! The final /s/ is aspirated or dropped.",
+          "why_es": "En el Caribe la /s/ a final de sílaba suele aspirarse [h] o perderse: *quieres* → *quiere'*, *esas calles* → *esa' calle'*. El plural se entiende por el contexto.",
+          "why_en": "In the Caribbean, syllable-final /s/ is often aspirated [h] or lost: *quieres* → *quiere'*, *esas calles* → *esa' calle'*. The plural is understood from context.",
+          "hint_es": "Pista: busca un apóstrofo (').",
+          "next": "c"
+        },
+        "c": {
+          "type": "talk",
+          "lines": [{ "speaker": "Yaneris", "text": "¿Te monto en el motoconcho?", "en": "Shall I give you a ride on the motorbike taxi?" }],
+          "prompt_es": "¿Qué le dices a Yaneris?",
+          "prompt_en": "What do you say to Yaneris?",
+          "choices": [
+            {
+              "text": "¡Dale! Vamos al monumento.",
+              "en": "Sure! Let's go to the monument.",
+              "trust": 1,
+              "reply": [{ "speaker": "Yaneris", "text": "¡Agárrate duro, que nos vamo'!", "en": "Hold on tight, here we go!" }],
+              "note_es": "¡A la aventura! Yaneris está feliz.",
+              "note_en": "Off on an adventure! Yaneris is happy.",
+              "next": "end"
+            },
+            {
+              "text": "No, gracias, mejor tomo el camión.",
+              "en": "No thanks, I'll take the 'camión' instead.",
+              "trust": 0,
+              "reply": [{ "speaker": "Yaneris", "text": "¿El camión? Aquí eso e' pa' carga. ¡Tú quiere' decir la guagua!", "en": "The 'camión'? Here that's for cargo. You mean the 'guagua'!" }],
+              "note_es": "*Camión* = autobús en México; aquí, *guagua*.",
+              "note_en": "*Camión* = bus in Mexico; here, *guagua*.",
+              "next": "end"
+            },
+            {
+              "text": "Perdona, ¿qué significa «klk»?",
+              "en": "Sorry, what does 'klk' mean?",
+              "trust": 0,
+              "reply": [{ "speaker": "Yaneris", "text": "¡Klk e' «¿qué lo que?»! O sea, ¿qué tal? ¡Súbete!", "en": "'Klk' is '¿qué lo que?'! In other words, what's up? Hop on!" }],
+              "note_es": "*¿Qué lo que?* (klk) es un saludo dominicano informal.",
+              "note_en": "*¿Qué lo que?* (klk) is an informal Dominican greeting.",
+              "next": "end"
+            }
+          ]
+        },
+        "end": {
+          "type": "end",
+          "lines": [{ "speaker": "Yaneris", "text": "¡Esta noche hay merengue en el colmado! Y pon la radio, que esa Voz tiene a to' el mundo hablando.", "en": "There's merengue at the colmado tonight! And put the radio on, that Voice has everyone talking." }]
+        }
+      },
+      "reviewed": false
+    }
+  ]
+}

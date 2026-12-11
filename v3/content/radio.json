@@ -1,0 +1,23 @@
+{
+  "intro_es": "Mientras conduces, Tito abre las líneas: «¡Radio Medianoche! ¿Desde dónde nos llamas?». Escucha a cada oyente y sintoniza su lugar de origen. Cada acierto te da ⛽.",
+  "intro_en": "While you drive, Tito opens the phone lines: 'Radio Medianoche! Where are you calling from?' Listen to each caller and tune to where they're from. Each right answer earns ⛽.",
+  "callers": [
+    { "id": "r-es-1", "answer": "es", "text": "Hola, Tito. ¿Vosotros sabéis dónde puedo coger el ferry?", "why_es": "*Vosotros sabéis*: plural de confianza peninsular.", "why_en": "*Vosotros sabéis*: Spain's informal plural." },
+    { "id": "r-es-2", "answer": "es", "text": "Esta mañana he visto una furgoneta verde muy guay.", "why_es": "Perfecto para hoy (*he visto*) y *guay*: España.", "why_en": "Present perfect for today (*he visto*) and *guay*: Spain." },
+    { "id": "r-es-3", "answer": "es", "text": "¿Me ponéis la canción otra vez? ¡Es que mola mucho, tío!", "why_es": "*Ponéis*, *mola* y *tío*: España.", "why_en": "*Ponéis*, *mola* (it's cool) and *tío* (dude): Spain." },
+    { "id": "r-mx-1", "answer": "mx", "text": "¿Mande? Ah, sí, ¡qué padre programa, güey!", "why_es": "*¿Mande?*, *padre* y *güey*: México.", "why_en": "*¿Mande?*, *padre* (cool) and *güey* (dude): Mexico." },
+    { "id": "r-mx-2", "answer": "mx", "text": "Ahorita le marco a mi carnal. ¿Me espera tantito?", "why_es": "*Marcar* (llamar), *carnal* (amigo) y *tantito*: México.", "why_en": "*Marcar* (to call), *carnal* (buddy) and *tantito*: Mexico." },
+    { "id": "r-mx-3", "answer": "mx", "text": "¿Qué onda, Tito? Aquí comiendo unos chilaquiles bien chidos.", "why_es": "*¿Qué onda?*, *chilaquiles* y *chido*: México.", "why_en": "*¿Qué onda?*, *chilaquiles* and *chido* (cool): Mexico." },
+    { "id": "r-cu-1", "answer": "cu", "text": "¿Qué bolá, Tito? Aquí, asere, escuchándote desde la máquina.", "why_es": "*¿Qué bolá?*, *asere* y *máquina* (carro): Cuba.", "why_en": "*¿Qué bolá?*, *asere* and *máquina* (car): Cuba." },
+    { "id": "r-cu-2", "answer": "cu", "text": "Ayer cogí un almendrón pa' ir a la playa.", "why_es": "*Almendrón*: carro antiguo que hace de taxi colectivo en Cuba.", "why_en": "*Almendrón*: a vintage car used as a shared taxi in Cuba." },
+    { "id": "r-cu-3", "answer": "cu", "text": "Oye, la pue'ta de mi casa no cierra, compay.", "hint": "pue[tː]a", "why_es": "/r/ asimilada a la consonante siguiente (*pue[tː]a*) y *compay*: Cuba.", "why_en": "/r/ assimilated to the next consonant (*pue[tː]a*) and *compay*: Cuba." },
+    { "id": "r-pr-1", "answer": "pr", "text": "¡Wepa, Tito! Ahorita salgo a janguear con mi gente.", "why_es": "*¡Wepa!* y *janguear*: Puerto Rico.", "why_en": "*¡Wepa!* and *janguear*: Puerto Rico." },
+    { "id": "r-pr-2", "answer": "pr", "text": "Tito, ¿pol qué no ponen má' salsa en la radio?", "hint": "pol = por", "why_es": "/r/ lateralizada (*pol*): muy típica de Puerto Rico.", "why_en": "Lateralized /r/ (*pol*): very typical of Puerto Rico." },
+    { "id": "r-pr-3", "answer": "pr", "text": "¡Ay, bendito, Tito! ¡Qué calor hace hoy!", "why_es": "*¡Ay, bendito!*: exclamación muy puertorriqueña.", "why_en": "*¡Ay, bendito!*: a very Puerto Rican exclamation." },
+    { "id": "r-do-1", "answer": "do", "text": "¡Klk, Tito! Aquí oyendo el programa en el motoconcho.", "why_es": "*Klk* (¿qué lo que?) y *motoconcho*: República Dominicana.", "why_en": "*Klk* (what's up?) and *motoconcho* (motorbike taxi): Dominican Republic." },
+    { "id": "r-do-2", "answer": "do", "text": "Ello hay mucha' vaina' buena' en la radio hoy.", "why_es": "*Ello* expletivo y *vaina*: República Dominicana.", "why_en": "Expletive *ello* and *vaina*: Dominican Republic." },
+    { "id": "r-do-3", "answer": "do", "text": "Tito, mándame un saludo, poi favoi, que estoy en el colmado.", "hint": "poi favoi = por favor", "why_es": "/r/ vocalizada (*poi favoi*): Cibao dominicano.", "why_en": "Vocalized /r/ (*poi favoi*): Dominican Cibao." },
+    { "id": "r-do-4", "answer": "do", "text": "Tito, ese merengue está jevi, de verdá'.", "why_es": "*Jevi* (genial, del inglés *heavy*) y merengue: República Dominicana.", "why_en": "*Jevi* (cool, from English *heavy*) and merengue: Dominican Republic." }
+  ],
+  "reviewed": false
+}

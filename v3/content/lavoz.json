@@ -1,0 +1,321 @@
+{
+  "evidence": [
+    {
+      "id": "aspiracion",
+      "emoji": "💨",
+      "name_es": "/s/ aspirada o perdida",
+      "desc_es": "Se oye en las tres islas (y en Andalucía, Canarias…). Dice «Caribe», no qué isla.",
+      "points": [
+        "cu",
+        "pr",
+        "do"
+      ]
+    },
+    {
+      "id": "guagua",
+      "emoji": "🚌",
+      "name_es": "*guagua* (autobús)",
+      "desc_es": "Se usa en Cuba, Puerto Rico, la República Dominicana y Canarias.",
+      "points": [
+        "cu",
+        "pr",
+        "do"
+      ]
+    },
+    {
+      "id": "coger",
+      "emoji": "🤲",
+      "name_es": "*coger* neutro",
+      "desc_es": "En el Caribe (y en España) *coger* es neutro. No distingue entre islas.",
+      "points": [
+        "cu",
+        "pr",
+        "do"
+      ]
+    },
+    {
+      "id": "lateralizacion",
+      "emoji": "🅻",
+      "name_es": "/r/ como [l] (*puelta*)",
+      "desc_es": "De nuestras tres ciudades, es lo típico de San Juan.",
+      "points": [
+        "pr"
+      ]
+    },
+    {
+      "id": "janguear",
+      "emoji": "🎉",
+      "name_es": "*janguear*",
+      "desc_es": "Préstamo del inglés *hang out*, muy puertorriqueño.",
+      "points": [
+        "pr"
+      ]
+    },
+    {
+      "id": "pana",
+      "emoji": "🤝",
+      "name_es": "*pana* (amigo)",
+      "desc_es": "Se dice en Puerto Rico, la República Dominicana (y Venezuela). No basta para decidir.",
+      "points": [
+        "pr",
+        "do"
+      ]
+    },
+    {
+      "id": "zafacon",
+      "emoji": "🗑️",
+      "name_es": "*zafacón* (cubo de basura)",
+      "desc_es": "Se dice en Puerto Rico y en la República Dominicana.",
+      "points": [
+        "pr",
+        "do"
+      ]
+    },
+    {
+      "id": "geminacion",
+      "emoji": "🅃",
+      "name_es": "/r/ pegada a la consonante (*pue[tː]a*)",
+      "desc_es": "Asimilación típica del occidente de Cuba, La Habana incluida.",
+      "points": [
+        "cu"
+      ]
+    },
+    {
+      "id": "maquina",
+      "emoji": "🚗",
+      "name_es": "*máquina* (carro)",
+      "desc_es": "Uso coloquial cubano.",
+      "points": [
+        "cu"
+      ]
+    },
+    {
+      "id": "que-bola",
+      "emoji": "👋",
+      "name_es": "*¿Qué bolá?*",
+      "desc_es": "Saludo cubano.",
+      "points": [
+        "cu"
+      ]
+    },
+    {
+      "id": "asere",
+      "emoji": "🫂",
+      "name_es": "*asere*",
+      "desc_es": "«Amigo» en Cuba.",
+      "points": [
+        "cu"
+      ]
+    },
+    {
+      "id": "ello",
+      "emoji": "🅴",
+      "name_es": "*ello* expletivo",
+      "desc_es": "Sujeto vacío del español dominicano, sobre todo cibaeño.",
+      "points": [
+        "do"
+      ]
+    },
+    {
+      "id": "vaina",
+      "emoji": "📦",
+      "name_es": "*vaina* (cosa)",
+      "desc_es": "Muy dominicano (también en Venezuela y Colombia, pero no es lo típico en Cuba ni Puerto Rico).",
+      "points": [
+        "do"
+      ]
+    },
+    {
+      "id": "vocalizacion",
+      "emoji": "🅸",
+      "name_es": "/r/ como [i̯] (*poi favoi*)",
+      "desc_es": "Vocalización típica del Cibao dominicano.",
+      "points": [
+        "do"
+      ]
+    },
+    {
+      "id": "chin",
+      "emoji": "🤏",
+      "name_es": "*un chin* (un poquito)",
+      "desc_es": "Se dice en la República Dominicana y en Puerto Rico.",
+      "points": [
+        "do",
+        "pr"
+      ]
+    }
+  ],
+  "tito_nights": [
+    "¡Buenas noches, Caribe! Aquí *Radio Medianoche*. Y tenemos en la línea… ¡otra vez a La Voz!",
+    "Segunda noche y la línea vuelve a sonar… ¿Será ella? ¡Adelante, Voz!",
+    "Última llamada de la noche… Oyentes, silencio, que llama La Voz."
+  ],
+  "calls": {
+    "pr": [
+      {
+        "text": "Hola, Tito. Llevo año' buscando a mi vieja compañera de viaje. La última vez cogí la guagua pa' la playa y la dejé sola.",
+        "en": "Hi, Tito. I've been looking for my old travelling companion for years. The last time, I took the bus to the beach and left her alone.",
+        "clues": {
+          "año'": "aspiracion",
+          "cogí": "coger",
+          "guagua": "guagua"
+        },
+        "decoys": {
+          "pa'": "*Pa'* se oye en casi todo el mundo hispano: no te dice mucho.",
+          "playa": "Nada especial aquí."
+        }
+      },
+      {
+        "text": "Era verdecita, con una puelta de atrá' que nunca cerraba bien. ¡Qué tiempo' aquello'!",
+        "en": "She was green, with a back door that never closed properly. Those were the days!",
+        "hint": "puelta = puerta",
+        "clues": {
+          "puelta": "lateralizacion",
+          "atrá'": "aspiracion",
+          "tiempo'": "aspiracion",
+          "aquello'": "aspiracion"
+        },
+        "decoys": {
+          "verdecita": "Los diminutivos se usan en todas partes."
+        }
+      },
+      {
+        "text": "Si alguien la ve, que me llame. Esta noche me voy a janguear con mis pana', pero el zafacón de ella todavía está en mi casa.",
+        "en": "If anyone sees her, call me. Tonight I'm going out with my buddies, but her trash can is still at my house.",
+        "clues": {
+          "janguear": "janguear",
+          "pana'": "pana",
+          "zafacón": "zafacon"
+        },
+        "decoys": {
+          "llame": "*Que me llame*: nada especial."
+        }
+      }
+    ],
+    "cu": [
+      {
+        "text": "Buena' noche', Tito. Busco a una vieja amiga. Viajamo' junta' muchísimo, y cuando ella se rompía, cogíamo' la guagua.",
+        "en": "Good evening, Tito. I'm looking for an old friend. We travelled together a lot, and whenever she broke down we took the bus.",
+        "clues": {
+          "buena'": "aspiracion",
+          "noche'": "aspiracion",
+          "guagua": "guagua",
+          "cogíamo'": "coger"
+        },
+        "decoys": {
+          "muchísimo": "Superlativo: se usa en todas partes."
+        }
+      },
+      {
+        "text": "Era una máquina verde preciosa, con la pue'ta de atrá' que nunca cerraba bien.",
+        "en": "She was a beautiful green car, with a back door that never closed properly.",
+        "hint": "pue'ta = pue[tː]a, puerta",
+        "clues": {
+          "máquina": "maquina",
+          "pue'ta": "geminacion",
+          "atrá'": "aspiracion"
+        },
+        "decoys": {
+          "preciosa": "Nada especial aquí."
+        }
+      },
+      {
+        "text": "¿Qué bolá, asere? Perdona, Tito, es que estoy nerviosa. Si la encuentran, llámenme.",
+        "en": "What's up, buddy? Sorry, Tito, I'm just nervous. If you find her, call me.",
+        "clues": {
+          "bolá": "que-bola",
+          "asere": "asere"
+        },
+        "decoys": {
+          "llámenme": "*Ustedes* (*llámenme*) se usa en toda América: no distingue islas.",
+          "nerviosa": "Nada especial aquí."
+        }
+      }
+    ],
+    "do": [
+      {
+        "text": "Saludo', Tito. Ando buscando a mi compañera de viaje de toda la vida. La última ve' que la vi estaba al lado de una guagua, en la carretera.",
+        "en": "Greetings, Tito. I'm looking for my lifelong travelling companion. The last time I saw her she was next to a bus, on the road.",
+        "clues": {
+          "saludo'": "aspiracion",
+          "ve'": "aspiracion",
+          "guagua": "guagua"
+        },
+        "decoys": {
+          "carretera": "Nada especial aquí."
+        }
+      },
+      {
+        "text": "Era una vaina verde y grandota, con la pueita de atrá' floja. Ello e' que la extraño mucho.",
+        "en": "She was a big green thing, with a loose back door. The thing is, I miss her a lot.",
+        "clues": {
+          "vaina": "vaina",
+          "ello": "ello",
+          "atrá'": "aspiracion",
+          "e'": "aspiracion",
+          "pueita": "vocalizacion"
+        },
+        "decoys": {
+          "grandota": "Aumentativo: se usa en todas partes."
+        },
+        "hint": "pueita = puerta"
+      },
+      {
+        "text": "Si la ven, llámenme, poi favoi. A quien me la encuentre le brindo un chin de café.",
+        "en": "If you see her, call me, please. Whoever finds her gets a little coffee on me.",
+        "hint": "poi favoi = por favor",
+        "clues": {
+          "poi": "vocalizacion",
+          "favoi": "vocalizacion",
+          "chin": "chin"
+        },
+        "decoys": {
+          "llámenme": "*Ustedes* (*llámenme*) se usa en toda América: no distingue islas."
+        }
+      }
+    ]
+  },
+  "reveal": {
+    "pr": [
+      {
+        "speaker": "Rosa",
+        "text": "¡Ay, bendito! ¡Mi Tortuga! ¡Y la puelta sigue sin cerrar!",
+        "en": "Oh my goodness! My Tortuga! And the door still won't close!"
+      },
+      {
+        "speaker": "Rosa",
+        "text": "Yo soy La Voz. Vendí esta guagua hace año' pa' pagar mis estudio', y nunca la olvidé.",
+        "en": "I'm La Voz. I sold this van years ago to pay for my studies, and I never forgot her."
+      }
+    ],
+    "cu": [
+      {
+        "speaker": "Rosa",
+        "text": "¡Asere, mi máquina! ¡La pue'ta de atrá' sigue igualita!",
+        "en": "Oh wow, my car! The back door is exactly the same!"
+      },
+      {
+        "speaker": "Rosa",
+        "text": "Yo soy La Voz. Vendí esta máquina hace año' pa' pagar mis estudio', y nunca la olvidé.",
+        "en": "I'm La Voz. I sold this car years ago to pay for my studies, and I never forgot her."
+      }
+    ],
+    "do": [
+      {
+        "speaker": "Rosa",
+        "text": "¡Mi vaina verde! Ello e' que no lo puedo creer. ¡Venga, tómese un chin de café!",
+        "en": "My green thing! I just can't believe it. Come on, have a little coffee!"
+      },
+      {
+        "speaker": "Rosa",
+        "text": "Yo soy La Voz. Vendí esta furgoneta hace año' pa' pagar mis estudio', y nunca la olvidé.",
+        "en": "I'm La Voz. I sold this van years ago to pay for my studies, and I never forgot her."
+      }
+    ]
+  },
+  "epilogue_es": "Rosa no quiere que le devuelvas *La Tortuga*: «Una furgoneta así tiene que seguir viajando». Te regala un mapa viejo, lleno de notas, del resto del mundo hispanohablante… *Continuará.*",
+  "epilogue_en": "Rosa doesn't want *La Tortuga* back: 'A van like this has to keep travelling.' She gives you an old map, covered in notes, of the rest of the Spanish-speaking world… *To be continued.*",
+  "wrong_es": "Llegas a {place}… pero nadie conoce a La Voz. Esa noche suena la radio: «¡No estoy ahí! Escucha bien, que te lo dije todo».",
+  "wrong_en": "You arrive in {place}… but nobody knows La Voz. That night the radio crackles: 'I'm not there! Listen carefully — I told you everything.'",
+  "reviewed": false
+}

@@ -20,6 +20,17 @@ function read(file, optional = false) {
   }
 }
 
+// v3+ uses a different content format.
+if (existsSync(join(dir, 'game.json'))) {
+  const { validateV3 } = await import('./validate-v3.mjs');
+  const r = validateV3(read, errors, warnings);
+  for (const w of warnings) console.log(`warning: ${w}`);
+  for (const e of errors) console.log(`ERROR:   ${e}`);
+  console.log(`\n${version}: ${r.features} features, ${r.count} conversations, ${r.unreviewed} content items with reviewed:false.`);
+  console.log(errors.length ? `${errors.length} error(s).` : 'OK – no errors.');
+  process.exit(errors.length ? 1 : 0);
+}
+
 const route = read('route.json');
 const featuresFile = read('features.json');
 if (!route || !featuresFile) finish();

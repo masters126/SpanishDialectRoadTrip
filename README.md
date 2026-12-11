@@ -11,11 +11,28 @@ Every version lives in its own folder and stays playable forever:
 
 | Folder | Contents |
 | --- | --- |
-| [`v2/`](v2/) | **Latest.** v1 plus game feel: money you earn and spend, streaks, 1–3 stars, chat-style dialogue with characters, a timed minigame at the end of each region, passport stamps, a souvenir shop with power-ups, achievements, sound effects and an arcade "Modo detective". |
+| [`v3/`](v3/) | **Latest.** *Radio Medianoche*, a rebuilt Caribbean-only mystery. A caller, La Voz, phones a late-night radio show and you work out which city she is from by listening to how people speak. Branching conversations, a radio call-in segment, an evidence board and illustrated scenes drawn in code. |
+| [`v2/`](v2/) | v1 plus game feel: money you earn and spend, streaks, 1–3 stars, chat-style dialogue with characters, a timed minigame at the end of each region, passport stamps, a souvenir shop with power-ups, achievements, sound effects and an arcade "Modo detective". |
 | [`v1/`](v1/) | MVP: España (centro-norte) → México (centro) → El Caribe (Cuba, Puerto Rico, R. D.). 15 encounters, 26 notebook features. |
 
 Each version saves progress in the browser's localStorage under its own key (`sdrt:v1:save`, `sdrt:v2:save`, …),
 so playing a new version never touches an old version's save.
+
+## How to play (v3: Radio Medianoche)
+You drive La Tortuga, a green van, between La Habana, San Juan and Santiago de los Caballeros. Each night a mystery
+caller, **La Voz**, phones Tito's radio show. Her hometown is chosen at random each game.
+- **Map 🗺️:** pick the next city. Each trip costs 4 ⛽.
+- **Radio on the road 📻:** listeners call in. Tune each one to the station of the place they're from
+  (España, México, Cuba, Puerto Rico, R. Dominicana). Each right answer earns ⛽, and a streak earns a bonus.
+  If you arrive with too little fuel, the tow truck (grúa) brings you in. There is no game over.
+- **In town:** two conversations per city.
+  - **Escuchar:** tap the word that shows the feature.
+  - **Hablar:** choose how to reply, which wins people's trust 💛. Enough trust earns a favour (fuel or a clue).
+- **At night 🌙:** La Voz calls. Tap up to 3 words that give her away. Real clues get pinned to your board 📌;
+  some words are decoys.
+- **Finale:** choose La Voz's city and up to 2 pieces of evidence. A clue heard on all three islands proves nothing.
+  Diagnostic clues earn stars, and the final rank adds up stars, trust, radio score and tows.
+- The 📓 notebook collects the features you've met. Progress is saved automatically (`sdrt:v3:save`).
 
 ## How to play (v2)
 - **Money 💰:** start with 100. A right answer earns 10. Getting it on the first try builds a **streak 🔥**, which adds
@@ -34,6 +51,20 @@ so playing a new version never touches an old version's save.
 - Progress is saved automatically.
 
 ## Editing the content (no coding needed)
+**v3 content** (`v3/content/`):
+
+| File | What's in it |
+| --- | --- |
+| `game.json` | Fuel numbers, characters and avatars, radio stations, the three towns, prologue text |
+| `conversations.json` | Branching conversations: `say` lines, `listen` (words to tap, with `targets` and a `why`), `talk` (choices with `trust` changes), `end` (favour) |
+| `radio.json` | Radio callers: `text`, `answer` (station id), and `why_es`/`why_en` |
+| `lavoz.json` | Evidence cards (`points`: which places share the feature), La Voz's 3 nightly calls per hometown (`clues`: word → evidence id, `decoys`), the reveal and epilogue |
+| `features.json` | The notebook (same format as v1/v2) |
+
+In v3, `?dev&home=cu` (or `pr`, `do`) fixes La Voz's hometown so you can check each storyline.
+
+**v1/v2 content:**
+
 All text lives in plain JSON files in each version's `content/` folder (e.g. `v2/content/`):
 
 | File | What it holds |
@@ -91,13 +122,13 @@ python3 -m http.server 8000
 Then open http://localhost:8000/ and check the content with:
 
 ```bash
-node tools/validate.mjs v2
+node tools/validate.mjs v3   # or v1, v2
 ```
 
 ## Adding a new version
-1. Copy the latest folder: `cp -r v2 v3`
-2. In `v3/js/state.js`, change `SAVE_KEY` to `'sdrt:v3:save'`.
-3. Add v3 to the list in the root `index.html`, point the "¡Jugar!" link at `v3/`, and add a row to the table above.
+1. Copy the latest folder: `cp -r v3 v4`
+2. In `v4/js/state.js`, change `SAVE_KEY` to `'sdrt:v4:save'`.
+3. Add v4 to the list in the root `index.html`, point the "¡Jugar!" link at `v4/`, and add a row to the table above.
 
 ## Deploying to GitHub Pages
 In the repository: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)`**.
@@ -107,4 +138,6 @@ The site uses only relative paths and has no build step. The `.nojekyll` file te
 Plain HTML, CSS and JavaScript modules, with no libraries, no build step and no external requests.
 `main.js` (screens and flow), `engine.js` (encounters), `state.js` (save/load), `ui.js` (DOM helpers), and in v2
 `minigames.js` (timed games) and `fx.js` (synthesized sound effects, confetti and other animations, with no audio files).
+v3 adds `talk.js` (conversations and the tap-the-word widget), `radio.js` (the call-in segment) and `scenes.js`
+(SVG scenes and the island map).
 Animations respect the device's "reduce motion" setting.

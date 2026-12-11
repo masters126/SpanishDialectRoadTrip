@@ -1,0 +1,77 @@
+{
+  "startFuel": 3,
+  "tripCost": 4,
+  "maxFuel": 10,
+  "radioCallers": 4,
+  "streakBonusAt": 3,
+  "favorTrust": 2,
+  "characters": {
+    "Tito": "🎙️",
+    "La Voz": "📻",
+    "Yuniel": "🧑",
+    "Mercedes": "👩‍🍳",
+    "Jeanette": "👩‍🦱",
+    "Don Wilfredo": "👨‍🔧",
+    "Don Manuel": "👴",
+    "Yaneris": "🏍️",
+    "Rosa": "👵",
+    "Tú": "🎒"
+  },
+  "stations": [
+    { "id": "es", "label": "España", "flag": "🇪🇸" },
+    { "id": "mx", "label": "México", "flag": "🇲🇽" },
+    { "id": "cu", "label": "Cuba", "flag": "🇨🇺" },
+    { "id": "pr", "label": "Puerto Rico", "flag": "🇵🇷" },
+    { "id": "do", "label": "R. Dominicana", "flag": "🇩🇴" }
+  ],
+  "towns": [
+    {
+      "id": "habana",
+      "home": "cu",
+      "place": "La Habana",
+      "country": "Cuba",
+      "flag": "🇨🇺",
+      "scene": "malecon",
+      "conversations": ["hab-1", "hab-2"],
+      "blurb_es": "El Malecón, las máquinas antiguas y el mar.",
+      "blurb_en": "The Malecón seawall, vintage cars and the sea."
+    },
+    {
+      "id": "sanjuan",
+      "home": "pr",
+      "place": "San Juan",
+      "country": "Puerto Rico",
+      "flag": "🇵🇷",
+      "scene": "sanjuan",
+      "conversations": ["sj-1", "sj-2"],
+      "blurb_es": "Casas de colores, garitas y adoquines azules.",
+      "blurb_en": "Colourful houses, sentry boxes and blue cobblestones."
+    },
+    {
+      "id": "santiago",
+      "home": "do",
+      "place": "Santiago de los Caballeros",
+      "short": "Santiago",
+      "country": "República Dominicana",
+      "flag": "🇩🇴",
+      "scene": "colmado",
+      "conversations": ["stg-1", "stg-2"],
+      "blurb_es": "El corazón del Cibao: colmados, merengue y motoconchos.",
+      "blurb_en": "The heart of the Cibao: corner stores, merengue and motorbike taxis."
+    }
+  ],
+  "prologue_es": [
+    "Compraste por internet una furgoneta vieja y verde. Se llama *La Tortuga*.",
+    "Te la entregan en el puerto con el tanque casi vacío, una puerta de atrás que no cierra bien… y una radio que solo sintoniza un programa: *Radio Medianoche*, con Tito.",
+    "Esa misma noche llama una mujer misteriosa. Se hace llamar *La Voz* y busca a su «vieja compañera de viaje».",
+    "Tienes tres islas, un tanque de gasolina y tus oídos. ¿Descubrirás de dónde es La Voz?"
+  ],
+  "prologue_en": [
+    "You bought an old green van online. Her name is *La Tortuga* (the Turtle).",
+    "She's delivered at the port with an almost empty tank, a back door that won't close properly… and a radio that only picks up one show: *Radio Medianoche*, hosted by Tito.",
+    "That same night a mysterious woman calls in. She calls herself *La Voz* (the Voice) and she's looking for her 'old travelling companion'.",
+    "You have three islands, a tank of fuel and your ears. Can you work out where La Voz is from?"
+  ],
+  "ferry_note_es": "Nota: el ferry entre la República Dominicana y Puerto Rico existe de verdad; los saltos en barco con Cuba son licencia del juego.",
+  "reviewed": false
+}
