@@ -1,0 +1,105 @@
+{
+  "powerups": [
+    {
+      "id": "pista",
+      "emoji": "🧭",
+      "name_es": "Guía de bolsillo",
+      "name_en": "Pocket guide",
+      "desc_es": "Úsala en un encuentro para tachar una respuesta incorrecta.",
+      "desc_en": "Use it in an encounter to cross out one wrong answer.",
+      "price": 25
+    },
+    {
+      "id": "seguro",
+      "emoji": "🛟",
+      "name_es": "Seguro de viaje",
+      "name_en": "Travel insurance",
+      "desc_es": "Se activa solo: tu próximo error no te cuesta dinero ni rompe tu racha.",
+      "desc_en": "Activates automatically: your next mistake costs no money and doesn't break your streak.",
+      "price": 35
+    }
+  ],
+  "souvenirs": [
+    {
+      "id": "abanico",
+      "region": "spain",
+      "emoji": "🪭",
+      "name_es": "Abanico",
+      "desc_es": "Para los veranos de Madrid, que pueden pasar de 40 °C.",
+      "desc_en": "For Madrid summers, which can top 40 °C.",
+      "price": 20
+    },
+    {
+      "id": "bocata",
+      "region": "spain",
+      "emoji": "🥖",
+      "name_es": "Bocadillo de calamares",
+      "desc_es": "Un clásico madrileño, junto a la Plaza Mayor. Te lo comes de inmediato.",
+      "desc_en": "A Madrid classic, near the Plaza Mayor. You eat it on the spot.",
+      "price": 10
+    },
+    {
+      "id": "azulejo",
+      "region": "spain",
+      "emoji": "🟦",
+      "name_es": "Azulejo pintado",
+      "desc_es": "Un azulejo con el nombre de una calle, como los de los rótulos del centro de Madrid.",
+      "desc_en": "A tile with a street name, like the street signs in central Madrid.",
+      "price": 30
+    },
+    {
+      "id": "alebrije",
+      "region": "mexico",
+      "emoji": "🦎",
+      "name_es": "Alebrije",
+      "desc_es": "Una criatura fantástica de colores. Los alebrijes nacieron en la Ciudad de México con el artesano Pedro Linares.",
+      "desc_en": "A colourful fantasy creature. Alebrijes were born in Mexico City with the artisan Pedro Linares.",
+      "price": 35
+    },
+    {
+      "id": "pastor",
+      "region": "mexico",
+      "emoji": "🌮",
+      "name_es": "Taco al pastor",
+      "desc_es": "Con piña, cebolla y cilantro. Desaparece en dos mordidas.",
+      "desc_en": "With pineapple, onion and cilantro. Gone in two bites.",
+      "price": 10
+    },
+    {
+      "id": "papel-picado",
+      "region": "mexico",
+      "emoji": "🎊",
+      "name_es": "Papel picado",
+      "desc_es": "Banderitas de papel recortado para decorar las fiestas.",
+      "desc_en": "Cut-paper banners to decorate for celebrations.",
+      "price": 20
+    },
+    {
+      "id": "domino",
+      "region": "caribbean",
+      "emoji": "🁫",
+      "name_es": "Juego de dominó",
+      "desc_es": "En Cuba, Puerto Rico y la República Dominicana el dominó se juega en la calle, en el parque y en el colmado.",
+      "desc_en": "In Cuba, Puerto Rico and the Dominican Republic dominoes are played on the street, in the park and at the colmado.",
+      "price": 30
+    },
+    {
+      "id": "cafe",
+      "region": "caribbean",
+      "emoji": "☕",
+      "name_es": "Paquete de café",
+      "desc_es": "Café de la montaña, para llevarte un chin del Caribe a casa.",
+      "desc_en": "Mountain-grown coffee, to take a little bit of the Caribbean home.",
+      "price": 15
+    },
+    {
+      "id": "maracas",
+      "region": "caribbean",
+      "emoji": "🪇",
+      "name_es": "Maracas",
+      "desc_es": "Las maracas acompañan la salsa, el son cubano y muchos otros ritmos del Caribe.",
+      "desc_en": "Maracas accompany salsa, Cuban son and many other Caribbean rhythms.",
+      "price": 25
+    }
+  ]
+}

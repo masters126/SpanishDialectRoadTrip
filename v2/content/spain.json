@@ -1,0 +1,214 @@
+{
+  "encounters": [
+    {
+      "id": "es-01-llegada",
+      "title": "Llegada a Madrid",
+      "setting_es": "Sales de la terminal del aeropuerto de Barajas. Lucía te da dos besos.",
+      "setting_en": "You walk out of the terminal at Barajas airport. Lucía greets you with two kisses on the cheek.",
+      "features": ["perfecto-hoy", "yeismo"],
+      "lines": [
+        { "speaker": "Lucía", "text": "¡Por fin! ¿Qué tal el vuelo?", "en": "Finally! How was the flight?" },
+        { "speaker": "Lucía", "text": "Yo esta mañana *he ido* al Rastro y te *he comprado* un regalito. El coche está allí, vamos.", "en": "This morning I went to the Rastro flea market and bought you a little present. The car is over there, let's go.", "ipa": "[ʝo ˈesta maˈɲana e ˈiðo al ˈrastɾo i te e komˈpɾaðo un reɣaˈlito | el ˈkotʃe esˈta aˈʝi ˈbamos]" }
+      ],
+      "question": {
+        "type": "identify",
+        "prompt_es": "Lucía dice *he ido* y *he comprado* para hablar de esta mañana. ¿Por qué?",
+        "prompt_en": "Lucía says *he ido* and *he comprado* to talk about this morning. Why?",
+        "options": [
+          {
+            "text": "En el centro-norte de España se suele usar el pretérito perfecto para hechos ocurridos hoy.",
+            "en": "In north-central Spain the present perfect is usually used for things that happened today.",
+            "correct": true,
+            "feedback_es": "Exacto. *Esta mañana* forma parte de «hoy», así que en Madrid lo normal es *he ido*.",
+            "feedback_en": "Exactly. *Esta mañana* 'this morning' is part of 'today', so in Madrid *he ido* is the usual choice."
+          },
+          {
+            "text": "Porque la acción todavía no ha terminado.",
+            "en": "Because the action hasn't finished yet.",
+            "correct": false,
+            "feedback_es": "La visita al Rastro ya terminó: Lucía está en el aeropuerto. Piensa en *cuándo* ocurrió.",
+            "feedback_en": "The trip to the Rastro is over: Lucía is at the airport. Think about *when* it happened."
+          },
+          {
+            "text": "Porque está hablando de forma muy formal.",
+            "en": "Because she is speaking very formally.",
+            "correct": false,
+            "feedback_es": "Lucía habla de manera totalmente informal con una amiga. La elección del tiempo no tiene que ver con la formalidad.",
+            "feedback_en": "Lucía is speaking completely informally with a friend. The tense choice has nothing to do with formality."
+          }
+        ]
+      },
+      "explanation_es": "En gran parte de España, el pretérito perfecto (*he ido*) se usa para acciones dentro de un periodo que incluye el presente: *hoy*, *esta mañana*, *esta semana*. Para *ayer* se usaría el indefinido: *Ayer fui al Rastro*. Fíjate también en *allí*: como casi todos los madrileños, Lucía es yeísta y pronuncia *ll* igual que *y*.",
+      "explanation_en": "In much of Spain, the present perfect (*he ido*) is used for actions within a period that includes the present: *hoy*, *esta mañana*, *esta semana*. For *ayer* 'yesterday' you'd use the preterite: *Ayer fui al Rastro*. Notice *allí* too: like almost all Madrid speakers, Lucía is yeísta and pronounces *ll* the same as *y*.",
+      "reviewed": false
+    },
+    {
+      "id": "es-02-terraza",
+      "title": "En la terraza",
+      "setting_es": "Por la tarde, Lucía y su amigo Dani te llevan a una terraza en La Latina. Llega el camarero.",
+      "setting_en": "In the afternoon, Lucía and her friend Dani take you to a terrace bar in La Latina. The waiter comes over.",
+      "features": ["vosotros"],
+      "lines": [
+        { "speaker": "Camarero", "text": "Buenas, chicos. ¿Qué *vais* a tomar?", "en": "Hi, guys. What are you having?", "ipa": "[ˈbwenas ˈtʃikos | ˈke βajs a toˈmaɾ]" },
+        { "speaker": "Dani", "text": "Mmm… no sé. Pide tú primero.", "en": "Hmm… I don't know. You order first." }
+      ],
+      "question": {
+        "type": "respond",
+        "prompt_es": "Quieres preguntarles a Lucía y a Dani qué van a pedir. ¿Qué les dices?",
+        "prompt_en": "You want to ask Lucía and Dani what they're going to order. What do you say to them?",
+        "options": [
+          {
+            "text": "¿Y vosotros qué queréis?",
+            "en": "And what do you guys want?",
+            "correct": true,
+            "feedback_es": "Perfecto. Con amigos, en Madrid se usa *vosotros* con el verbo en segunda persona del plural: *queréis*.",
+            "feedback_en": "Perfect. With friends, people in Madrid use *vosotros* with the second-person plural verb: *queréis*."
+          },
+          {
+            "text": "¿Y ustedes qué quieren?",
+            "en": "And what do you (formal) want?",
+            "correct": false,
+            "feedback_es": "Se entiende, y en América sería lo normal. Pero en Madrid *ustedes* es la forma de respeto: con tus amigos sonaría distante, casi como tratarlos de *usted*.",
+            "feedback_en": "It's understood, and in Latin America it would be the norm. But in Madrid *ustedes* is the formal form: with your friends it would sound distant, almost like calling them *usted*."
+          },
+          {
+            "text": "¿Y vosotros qué quiere?",
+            "en": "(verb in the wrong person)",
+            "correct": false,
+            "feedback_es": "*Vosotros* va con un verbo en segunda persona del plural: *queréis*, no *quiere*.",
+            "feedback_en": "*Vosotros* takes a second-person plural verb: *queréis*, not *quiere*."
+          }
+        ]
+      },
+      "explanation_es": "En la mayor parte de España hay dos plurales para «you»: *vosotros* (confianza) y *ustedes* (respeto). El camarero también os habla de *vosotros* (*¿Qué vais a tomar?*) porque en una terraza informal es lo habitual.",
+      "explanation_en": "In most of Spain there are two plural forms of 'you': *vosotros* (informal) and *ustedes* (formal). The waiter also uses *vosotros* (*¿Qué vais a tomar?*) because that's normal at a casual terrace bar.",
+      "reviewed": false
+    },
+    {
+      "id": "es-03-abuela",
+      "title": "La llamada de la abuela",
+      "setting_es": "Lucía pone el móvil en altavoz. Es su abuela, que vive en Valladolid.",
+      "setting_en": "Lucía puts her phone on speaker. It's her grandmother, who lives in Valladolid.",
+      "features": ["distincion", "s-apical", "jota-velar"],
+      "lines": [
+        { "speaker": "Abuela", "text": "Hija, hoy no puedo hablar mucho, que tengo que *cocer* los garbanzos para el cocido de mañana.", "en": "Dear, I can't talk long today, I have to cook the chickpeas for tomorrow's stew.", "hint": "co[θ]er, con /θ/ como la *th* de *think*", "ipa": "[ˈixa | oj no ˈpweðo aˈβlaɾ ˈmutʃo | ke ˈteŋɡo ke koˈθeɾ loz ɣaɾˈβanθos ˈpaɾa el koˈθiðo ðe maˈɲana]" },
+        { "speaker": "Lucía", "text": "Vale, abuela. ¡Un beso!", "en": "OK, grandma. Love you!" }
+      ],
+      "question": {
+        "type": "interpret",
+        "prompt_es": "¿Qué tiene que hacer la abuela?",
+        "prompt_en": "What does the grandmother have to do?",
+        "options": [
+          {
+            "text": "Cocinar los garbanzos en agua.",
+            "en": "Cook the chickpeas in water.",
+            "correct": true,
+            "feedback_es": "¡Eso es! Dijo *cocer* [koˈθeɾ], con /θ/: cocinar en un líquido.",
+            "feedback_en": "That's it! She said *cocer* [koˈθeɾ], with /θ/: to cook in liquid."
+          },
+          {
+            "text": "Coser (con aguja e hilo) un saco de garbanzos.",
+            "en": "Sew (with needle and thread) a sack of chickpeas.",
+            "correct": false,
+            "feedback_es": "Con distinción, *coser* [koˈseɾ] y *cocer* [koˈθeɾ] suenan diferente. La abuela pronunció /θ/, no /s/.",
+            "feedback_en": "With distinción, *coser* [koˈseɾ] 'sew' and *cocer* [koˈθeɾ] 'cook' sound different. The grandmother said /θ/, not /s/."
+          },
+          {
+            "text": "Comprar los garbanzos en el mercado.",
+            "en": "Buy the chickpeas at the market.",
+            "correct": false,
+            "feedback_es": "No dice nada de comprar. Escucha el verbo: *co_er*.",
+            "feedback_en": "She says nothing about buying. Listen to the verb: *co_er*."
+          }
+        ]
+      },
+      "explanation_es": "En el centro y norte de España, *z* y *c* (ante *e, i*) suenan /θ/, distinto de /s/: es la *distinción*. Por eso *cocer* y *coser* no se confunden. Fíjate también en la /s/ de la abuela, que se articula con la punta de la lengua (apicoalveolar), y en su *j* de *hija*, con una fricción fuerte en la parte de atrás de la boca.",
+      "explanation_en": "In central and northern Spain, *z* and *c* (before *e, i*) sound /θ/, distinct from /s/: this is *distinción*. That's why *cocer* and *coser* don't get confused. Notice also the grandmother's /s/, made with the tip of the tongue (apico-alveolar), and the *j* in *hija*, with strong friction at the back of the mouth.",
+      "reviewed": false
+    },
+    {
+      "id": "es-04-metro",
+      "title": "¿Cogemos el metro?",
+      "setting_es": "Queréis ir al centro. Lucía mira el móvil.",
+      "setting_en": "You all want to go downtown. Lucía checks her phone.",
+      "features": ["vocab-espana"],
+      "lines": [
+        { "speaker": "Lucía", "text": "Vale, *cogemos* el metro hasta Sol y luego vamos andando. ¿Llevas el *móvil* cargado?", "en": "OK, we'll take the metro to Sol and then walk. Is your phone charged?" },
+        { "speaker": "Dani", "text": "¡Qué *guay*! Así vemos la Puerta del Sol.", "en": "Cool! That way we'll see the Puerta del Sol." }
+      ],
+      "question": {
+        "type": "interpret",
+        "prompt_es": "¿Qué significa *coger* en lo que dice Lucía?",
+        "prompt_en": "What does *coger* mean in what Lucía says?",
+        "options": [
+          {
+            "text": "Tomar (un medio de transporte).",
+            "en": "To take (a means of transport).",
+            "correct": true,
+            "feedback_es": "Sí. En España *coger* es un verbo neutro y muy frecuente: *coger el metro*, *coger un taxi*, *coger el teléfono*.",
+            "feedback_en": "Yes. In Spain *coger* is a neutral, very common verb: *coger el metro* 'take the metro', *coger un taxi*, *coger el teléfono* 'answer the phone'."
+          },
+          {
+            "text": "Esperar.",
+            "en": "To wait for.",
+            "correct": false,
+            "feedback_es": "No: Lucía no habla de esperar, sino de *usar* el metro para llegar a Sol.",
+            "feedback_en": "No: Lucía isn't talking about waiting but about *using* the metro to get to Sol."
+          },
+          {
+            "text": "Evitar.",
+            "en": "To avoid.",
+            "correct": false,
+            "feedback_es": "Al contrario: van a ir en metro hasta Sol.",
+            "feedback_en": "The opposite: they're going to ride the metro to Sol."
+          }
+        ]
+      },
+      "explanation_es": "¡Ojo al viajar! En México y en otros países de América (como Argentina), *coger* tiene un sentido sexual vulgar, y allí se prefiere *tomar* o *agarrar*. Otras palabras peninsulares de esta escena: *móvil* (celular), *vale* (de acuerdo), *guay* (genial).",
+      "explanation_en": "Careful when you travel! In Mexico and other countries (like Argentina), *coger* has a vulgar sexual meaning, so people there say *tomar* or *agarrar*. Other Spain words in this scene: *móvil* (cell phone), *vale* (OK), *guay* (cool).",
+      "reviewed": false
+    },
+    {
+      "id": "es-05-pablo",
+      "title": "¿Has visto a Pablo?",
+      "setting_es": "Ya de noche, buscáis a Pablo, un amigo de Dani que iba a venir.",
+      "setting_en": "Later that night, you're looking for Pablo, a friend of Dani's who was supposed to come.",
+      "features": ["leismo", "d-intervocalica"],
+      "lines": [
+        { "speaker": "Lucía", "text": "Oye, Dani, ¿y Pablo?", "en": "Hey, Dani, where's Pablo?" },
+        { "speaker": "Dani", "text": "Sí, *le* he visto esta mañana en la facultad, pero me ha dicho que estaba muy *cansado*.", "hint": "…muy cansao", "en": "Yeah, I saw him this morning at the university, but he told me he was really tired.", "ipa": "[ˈsi le e ˈβisto ˈesta maˈɲana en la fakulˈtað | ˈpeɾo me a ˈðitʃo ke esˈtaβa ˈmuj kanˈsao]" }
+      ],
+      "question": {
+        "type": "identify",
+        "prompt_es": "¿Qué rasgo gramatical aparece en *le he visto*?",
+        "prompt_en": "What grammatical feature appears in *le he visto*?",
+        "options": [
+          {
+            "text": "Leísmo: *le* como complemento directo para una persona masculina (≈ *lo he visto*).",
+            "en": "Leísmo: *le* as the direct object for a male person (≈ *lo he visto*).",
+            "correct": true,
+            "feedback_es": "¡Muy bien! *Pablo* es complemento directo (vio *a Pablo*), y Dani usa *le* en vez de *lo*.",
+            "feedback_en": "Well done! *Pablo* is the direct object (he saw *Pablo*), and Dani uses *le* instead of *lo*."
+          },
+          {
+            "text": "Laísmo: *la* como complemento indirecto.",
+            "en": "Laísmo: *la* as an indirect object.",
+            "correct": false,
+            "feedback_es": "En la frase no aparece *la*. Fíjate en el pronombre *le*.",
+            "feedback_en": "There's no *la* in the sentence. Look at the pronoun *le*."
+          },
+          {
+            "text": "Voseo: *le* en lugar de *te*.",
+            "en": "Voseo: *le* instead of *te*.",
+            "correct": false,
+            "feedback_es": "El voseo es el uso de *vos* para «tú» (en Argentina, Centroamérica…). Aquí *le* se refiere a Pablo, una tercera persona.",
+            "feedback_en": "Voseo is the use of *vos* for 'you' (in Argentina, Central America…). Here *le* refers to Pablo, a third person."
+          }
+        ]
+      },
+      "explanation_es": "El leísmo de persona masculino singular (*le vi*, *le he visto*) es muy común en el centro y norte de España y la RAE lo considera aceptable. En América lo habitual es *lo vi*. Además, Dani dice *cansao*: en el habla informal, la /d/ de *-ado* suele debilitarse o desaparecer.",
+      "explanation_en": "Masculine singular personal leísmo (*le vi*, *le he visto*) is very common in central and northern Spain, and the RAE accepts it. In Latin America *lo vi* is the norm. Also, Dani says *cansao*: in informal speech the /d/ of *-ado* often weakens or disappears.",
+      "reviewed": false
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "encounters": [
+    {
+      "id": "cb-01-habana",
+      "place": "La Habana, Cuba",
+      "title": "La Habana: ¿Qué bolá?",
+      "setting_es": "Llegas a La Habana Vieja con Sam y Alex, dos viajeros que conociste en el vuelo. Un muchacho se acerca: es Yuniel, el primo de una amiga de Lucía.",
+      "setting_en": "You arrive in Old Havana with Sam and Alex, two travellers you met on the flight. A young man walks up: it's Yuniel, the cousin of a friend of Lucía's.",
+      "features": ["s-aspiracion"],
+      "lines": [
+        { "speaker": "Yuniel", "text": "¿Qué bolá, asere? ¿Ustede' son lo' amigo' de Marisol?", "en": "What's up, buddy? Are you (all) Marisol's friends?", "ipa": "[ˈke βoˈla aˈseɾe | uhˈteðe ˈson lo aˈmiɣo ðe maɾiˈsol]" }
+      ],
+      "question": {
+        "type": "interpret",
+        "prompt_es": "¿Qué te pregunta Yuniel?",
+        "prompt_en": "What is Yuniel asking you?",
+        "options": [
+          {
+            "text": "¿Ustedes son los amigos de Marisol?",
+            "en": "Are you (all) Marisol's friends?",
+            "correct": true,
+            "feedback_es": "¡Eso es! Aunque no se oiga la /s/, el verbo *son* y la situación (son tres) dejan claro que es plural.",
+            "feedback_en": "That's it! Even though you can't hear the /s/, the verb *son* and the situation (there are three of you) make it clear it's plural."
+          },
+          {
+            "text": "¿Usted es el amigo de Marisol?",
+            "en": "Are you (formal) Marisol's friend?",
+            "correct": false,
+            "feedback_es": "La /s/ final no se oye, pero el plural sigue ahí: mira el verbo *son* (no *es*) y el artículo.",
+            "feedback_en": "The final /s/ isn't heard, but the plural is still there: look at the verb *son* (not *es*) and the article."
+          },
+          {
+            "text": "¿Ustedes conocen a los amigos de Marisol?",
+            "en": "Do you (all) know Marisol's friends?",
+            "correct": false,
+            "feedback_es": "Yuniel no pregunta si los conocen, sino si *son* ellos.",
+            "feedback_en": "Yuniel isn't asking whether you know them, but whether you *are* them."
+          }
+        ]
+      },
+      "explanation_es": "En el Caribe la /s/ a final de sílaba se aspira [h] o se pierde: *ustedes* → [uhˈteðe], *los amigos* → [lo aˈmiɣo]. La gramática no cambia: el plural se recupera por el verbo, el artículo y el contexto. *¿Qué bolá?* (¿qué tal?) y *asere* (amigo) son expresiones típicamente cubanas.",
+      "explanation_en": "In the Caribbean, syllable-final /s/ is aspirated [h] or lost: *ustedes* → [uhˈteðe], *los amigos* → [lo aˈmiɣo]. The grammar doesn't change: plural is recovered from the verb, the article and the context. *¿Qué bolá?* (what's up?) and *asere* (buddy) are typically Cuban expressions.",
+      "reviewed": false
+    },
+    {
+      "id": "cb-02-guagua",
+      "place": "La Habana, Cuba",
+      "title": "La Habana: la guagua",
+      "setting_es": "Yuniel les propone un plan para la tarde.",
+      "setting_en": "Yuniel suggests a plan for the afternoon.",
+      "features": ["vocab-caribe", "jota-aspirada", "n-velar"],
+      "lines": [
+        { "speaker": "Yuniel", "text": "Vamo' a coger la *guagua* pa' la playa. Y despué' comemo' pan con lechón.", "en": "Let's take the bus to the beach. And afterwards we'll eat a roast pork sandwich.", "ipa": "[ˈbamo a koˈheɾ la ˈɣwaɣwa pa la ˈplaʝa | i ðehˈpwe koˈmemo ˈpaŋ koŋ leˈtʃoŋ]" }
+      ],
+      "question": {
+        "type": "interpret",
+        "prompt_es": "¿Qué es la *guagua* en Cuba?",
+        "prompt_en": "What is a *guagua* in Cuba?",
+        "options": [
+          {
+            "text": "El autobús.",
+            "en": "The bus.",
+            "correct": true,
+            "feedback_es": "Sí. *Guagua* es el autobús en Cuba, Puerto Rico, la República Dominicana y también en Canarias.",
+            "feedback_en": "Yes. *Guagua* means bus in Cuba, Puerto Rico, the Dominican Republic and also the Canary Islands."
+          },
+          {
+            "text": "Un bebé.",
+            "en": "A baby.",
+            "correct": false,
+            "feedback_es": "¡En los Andes sí! En Chile, Perú, Ecuador o Bolivia *guagua* (del quechua) significa «bebé». Pero en el Caribe es otra cosa: nadie va a la playa en un bebé.",
+            "feedback_en": "In the Andes, yes! In Chile, Peru, Ecuador or Bolivia *guagua* (from Quechua) means 'baby'. But in the Caribbean it's something else: you're not riding to the beach on a baby."
+          },
+          {
+            "text": "Una bicicleta.",
+            "en": "A bicycle.",
+            "correct": false,
+            "feedback_es": "No. Pista: es un medio de transporte público.",
+            "feedback_en": "No. Hint: it's a form of public transport."
+          }
+        ]
+      },
+      "explanation_es": "En el Caribe, como en España, *coger* es neutro: *coger la guagua*. Escucha también la *j* de *coger*: suena como una aspiración suave [h], no como la jota fuerte de Madrid. Y la /n/ final de *pan* y *lechón* se pronuncia velar, [ŋ], como la *ng* inglesa.",
+      "explanation_en": "In the Caribbean, as in Spain, *coger* is neutral: *coger la guagua*. Listen to the *j* in *coger* too: it sounds like a soft aspiration [h], not the strong jota of Madrid. And the final /n/ of *pan* and *lechón* is velar, [ŋ], like English *ng*.",
+      "reviewed": false
+    },
+    {
+      "id": "cb-03-sanjuan",
+      "place": "San Juan, Puerto Rico",
+      "title": "San Juan: ¿Qué tú quieres hacer?",
+      "setting_es": "Segunda parada: San Juan, Puerto Rico. Te recibe Jeanette, una amiga de Yuniel que estudia en la UPR.",
+      "setting_en": "Second stop: San Juan, Puerto Rico. Jeanette, a friend of Yuniel's who studies at the University of Puerto Rico, meets you.",
+      "features": ["preguntas-sin-inversion", "pronombres-explicitos"],
+      "lines": [
+        { "speaker": "Jeanette", "text": "¡Al fin llegaste! ¿Qué *tú quiere'* hacer esta noche?", "en": "You finally made it! What do you want to do tonight?", "ipa": "[al ˈfin ʝeˈɣahte | ˈke ˈtu ˈkjeɾe aˈseɾ ˈehta ˈnotʃe]" },
+        { "speaker": "Jeanette", "text": "Podemo' *janguear* en el Viejo San Juan. ¡Va a estar bien *chévere*!", "en": "We can hang out in Old San Juan. It's going to be really cool!" }
+      ],
+      "question": {
+        "type": "identify",
+        "prompt_es": "¿Qué tiene de particular la pregunta *¿Qué tú quieres hacer?*?",
+        "prompt_en": "What is special about the question *¿Qué tú quieres hacer?*?",
+        "options": [
+          {
+            "text": "El pronombre *tú* va antes del verbo, sin inversión.",
+            "en": "The pronoun *tú* comes before the verb, without inversion.",
+            "correct": true,
+            "feedback_es": "¡Muy bien! En el Caribe es muy común: *¿Qué tú quieres?*, *¿Dónde tú vives?*.",
+            "feedback_en": "Well done! It's very common in the Caribbean: *¿Qué tú quieres?*, *¿Dónde tú vives?*."
+          },
+          {
+            "text": "Usa *tú* en lugar de *vos*.",
+            "en": "It uses *tú* instead of *vos*.",
+            "correct": false,
+            "feedback_es": "Puerto Rico no es una zona de voseo (eso es en Argentina, Uruguay, Centroamérica…). La clave aquí es el orden de las palabras.",
+            "feedback_en": "Puerto Rico isn't a voseo area (that's Argentina, Uruguay, Central America…). The key here is word order."
+          },
+          {
+            "text": "Es un error: debería decir *¿Qué quieres tú?*.",
+            "en": "It's a mistake: it should be *¿Qué quieres tú?*.",
+            "correct": false,
+            "feedback_es": "No es un error, sino un patrón sistemático y muy extendido del español caribeño, usado por hablantes de todos los niveles educativos.",
+            "feedback_en": "It's not a mistake but a systematic, widespread pattern of Caribbean Spanish, used by speakers of all educational backgrounds."
+          }
+        ]
+      },
+      "explanation_es": "En el español caribeño los pronombres sujeto aparecen más a menudo que en otras variedades, y en las preguntas con palabra interrogativa pueden ir antes del verbo: *¿Qué tú quieres?*. Además, Jeanette usa léxico puertorriqueño: *janguear* (salir, pasar el rato; del inglés *hang out*) y *chévere* (genial).",
+      "explanation_en": "In Caribbean Spanish, subject pronouns appear more often than in other varieties, and in wh-questions they can come before the verb: *¿Qué tú quieres?*. Jeanette also uses Puerto Rican vocabulary: *janguear* (to hang out; from English) and *chévere* (cool).",
+      "reviewed": false
+    },
+    {
+      "id": "cb-04-puelta",
+      "place": "San Juan, Puerto Rico",
+      "title": "San Juan: la cita",
+      "setting_es": "Jeanette tiene que irse a clase, pero queda contigo para la noche.",
+      "setting_en": "Jeanette has to go to class, but she arranges to meet you that evening.",
+      "features": ["liquidas"],
+      "lines": [
+        { "speaker": "Jeanette", "text": "Nos vemo' a la' ocho en la *puelta* del hotel, ¿okey?", "en": "See you at eight at the hotel door, OK?", "ipa": "[noh ˈβemo a la ˈotʃo en la ˈpwelta ðel oˈtel | oˈkej]" }
+      ],
+      "question": {
+        "type": "interpret",
+        "prompt_es": "¿Dónde vas a encontrarte con Jeanette?",
+        "prompt_en": "Where are you going to meet Jeanette?",
+        "options": [
+          {
+            "text": "En la puerta del hotel.",
+            "en": "At the hotel door.",
+            "correct": true,
+            "feedback_es": "¡Exacto! *Puelta* es *puerta* con la /r/ final de sílaba pronunciada como [l].",
+            "feedback_en": "Exactly! *Puelta* is *puerta* with the syllable-final /r/ pronounced as [l]."
+          },
+          {
+            "text": "En el puerto, cerca del hotel.",
+            "en": "At the port, near the hotel.",
+            "correct": false,
+            "feedback_es": "Buena idea, pero no. Fíjate en el artículo femenino: *la puelta* → *la puerta*.",
+            "feedback_en": "Good guess, but no. Look at the feminine article: *la puelta* → *la puerta*."
+          },
+          {
+            "text": "Al dar la vuelta, detrás del hotel.",
+            "en": "Around the corner, behind the hotel.",
+            "correct": false,
+            "feedback_es": "*Puelta* no es *vuelta*: empieza por /p/. Piensa en qué palabra con /r/ puede convertirse en *puelta*.",
+            "feedback_en": "*Puelta* isn't *vuelta*: it starts with /p/. Think of which word with /r/ could turn into *puelta*."
+          }
+        ]
+      },
+      "explanation_es": "En Puerto Rico la /r/ a final de sílaba se pronuncia a menudo como [l] (lateralización): *puerta* → *puelta*, *Puerto Rico* → *Puelto Rico*. En el occidente de Cuba sería más bien *pue[tː]a*, con la /r/ asimilada a la consonante siguiente, y en el Cibao dominicano *pue[i̯]ta*. ¡Lo vas a oír en la próxima parada!",
+      "explanation_en": "In Puerto Rico, syllable-final /r/ is often pronounced as [l] (lateralization): *puerta* → *puelta*, *Puerto Rico* → *Puelto Rico*. In western Cuba you'd hear something like *pue[tː]a*, with /r/ assimilated to the following consonant, and in the Dominican Cibao *pue[i̯]ta*. You'll hear it at the next stop!",
+      "reviewed": false
+    },
+    {
+      "id": "cb-05-cibao",
+      "place": "Santiago de los Caballeros, R. D.",
+      "title": "Santiago: en el colmado",
+      "setting_es": "Última parada: Santiago de los Caballeros, en el Cibao (República Dominicana). Entras en un colmado, la tiendita de barrio. Don Manuel, el dueño, te saluda.",
+      "setting_en": "Last stop: Santiago de los Caballeros, in the Cibao (Dominican Republic). You walk into a colmado, the neighbourhood corner store. Don Manuel, the owner, greets you.",
+      "features": ["ello-expletivo"],
+      "lines": [
+        { "speaker": "Don Manuel", "text": "*Ello* hay mucha gente hoy en el colmado. Siéntese y tome un *chin* de café, *poi favoi*.", "hint": "poi favoi = por favor", "en": "There are a lot of people at the store today. Have a seat and have a little coffee, please.", "ipa": "[ˈeʝo ˈaj ˈmutʃa ˈhente ˈoj en el koi̯ˈmao | ˈsjentese i ˈtome un ˈtʃin de kaˈfe poi̯ faˈβoi̯]" }
+      ],
+      "question": {
+        "type": "interpret",
+        "prompt_es": "¿Qué te ofrece Don Manuel?",
+        "prompt_en": "What is Don Manuel offering you?",
+        "options": [
+          {
+            "text": "Un poquito de café.",
+            "en": "A little bit of coffee.",
+            "correct": true,
+            "feedback_es": "¡Eso es! En la República Dominicana *un chin* es «un poquito».",
+            "feedback_en": "That's it! In the Dominican Republic *un chin* means 'a little bit'."
+          },
+          {
+            "text": "Un café traído de China.",
+            "en": "Coffee brought from China.",
+            "correct": false,
+            "feedback_es": "Ja, ja, no. *Chin* no tiene nada que ver con China: es una cantidad pequeña.",
+            "feedback_en": "Ha ha, no. *Chin* has nothing to do with China: it's a small amount."
+          },
+          {
+            "text": "Una taza muy grande de café.",
+            "en": "A very large cup of coffee.",
+            "correct": false,
+            "feedback_es": "Al contrario: *un chin* es una cantidad pequeña.",
+            "feedback_en": "The opposite: *un chin* is a small amount."
+          }
+        ]
+      },
+      "explanation_es": "Don Manuel habla como muchos cibaeños mayores: usa *ello* como sujeto vacío (*Ello hay mucha gente* = Hay mucha gente) y vocaliza la /r/ y la /l/ a final de sílaba (*poi favoi* = por favor). *Chin* (un poco) es léxico dominicano.",
+      "explanation_en": "Don Manuel speaks like many older people from the Cibao: he uses *ello* as a dummy subject (*Ello hay mucha gente* = There are a lot of people) and vocalizes syllable-final /r/ and /l/ (*poi favoi* = por favor). *Chin* (a little) is Dominican vocabulary.",
+      "reviewed": false
+    }
+  ]
+}

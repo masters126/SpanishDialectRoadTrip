@@ -1,0 +1,81 @@
+{
+  "startBudget": 100,
+  "wrongCost": 20,
+  "rightReward": 10,
+  "streakBonus": 5,
+  "maxStreakBonus": 15,
+  "callHomeAmount": 60,
+  "characters": {
+    "Lucía": "👩",
+    "Dani": "🧔",
+    "Camarero": "🤵",
+    "Abuela": "👵",
+    "Doña Lupe": "👩‍🦳",
+    "Taquero": "👨‍🍳",
+    "Itzel": "👩‍🎓",
+    "Beto": "👨‍🎓",
+    "Yuniel": "🧑",
+    "Jeanette": "👩‍🦱",
+    "Don Manuel": "👴",
+    "Tú": "🎒"
+  },
+  "regions": [
+    {
+      "id": "spain",
+      "file": "spain.json",
+      "name_es": "España (centro-norte)",
+      "name_en": "Spain (north-central)",
+      "place_es": "Madrid",
+      "emoji": "🇪🇸",
+      "intro_es": "Aterrizas en Madrid. Tu amiga Lucía te espera en el aeropuerto y vas a pasar unos días con ella y sus amigos. Escucha bien: aquí la gente distingue entre *casa* y *caza*, habla de *vosotros* y usa mucho el pretérito perfecto.",
+      "intro_en": "You land in Madrid. Your friend Lucía is waiting at the airport and you will spend a few days with her and her friends. Listen carefully: here people distinguish *casa* from *caza*, use *vosotros* and use the present perfect a lot.",
+      "features": [
+        "perfecto-hoy",
+        "vosotros",
+        "distincion",
+        "vocab-espana",
+        "leismo"
+      ],
+      "minigame": "es-distincion"
+    },
+    {
+      "id": "mexico",
+      "file": "mexico.json",
+      "name_es": "México (centro)",
+      "name_en": "Mexico (central)",
+      "place_es": "Ciudad de México",
+      "emoji": "🇲🇽",
+      "intro_es": "Llegas a la Ciudad de México. Te quedas en un hostal de la colonia Roma y conoces a Itzel y Beto, dos estudiantes de la UNAM. Escucha bien: aquí *ustedes* sirve para todo plural, la /s/ final se pronuncia con claridad y *ahorita* puede significar muchas cosas.",
+      "intro_en": "You arrive in Mexico City. You stay at a hostel in the Roma neighbourhood and meet Itzel and Beto, two UNAM students. Listen carefully: here *ustedes* is the only plural 'you', final /s/ is pronounced clearly and *ahorita* can mean many things.",
+      "features": [
+        "mande",
+        "ustedes",
+        "ahorita",
+        "indefinido-hoy",
+        "seseo",
+        "vocab-mexico"
+      ],
+      "minigame": "mx-traductor"
+    },
+    {
+      "id": "caribbean",
+      "file": "caribbean.json",
+      "name_es": "El Caribe",
+      "name_en": "The Caribbean",
+      "place_es": "La Habana · San Juan · Santiago de los Caballeros",
+      "emoji": "🏝️",
+      "intro_es": "Última etapa: un recorrido por el Caribe hispanohablante. Empiezas en La Habana (Cuba), sigues en San Juan (Puerto Rico) y terminas en Santiago de los Caballeros, en el Cibao (República Dominicana). Escucha bien: la /s/ al final de sílaba muchas veces se aspira o desaparece, y la /r/ y la /l/ cambian según el país.",
+      "intro_en": "Final stage: a tour of the Spanish-speaking Caribbean. You start in Havana (Cuba), continue to San Juan (Puerto Rico) and finish in Santiago de los Caballeros, in the Cibao region (Dominican Republic). Listen carefully: syllable-final /s/ is often aspirated or dropped, and /r/ and /l/ change from country to country.",
+      "features": [
+        "s-aspiracion",
+        "vocab-caribe",
+        "jota-aspirada",
+        "n-velar",
+        "preguntas-sin-inversion",
+        "liquidas",
+        "ello-expletivo"
+      ],
+      "minigame": "cb-detective"
+    }
+  ]
+}
